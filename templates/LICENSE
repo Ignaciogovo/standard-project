@@ -1,0 +1,14 @@
+# Licencia de las plantillas (`templates/**`)
+
+Copyright (c) 2026 Ignaciogovo
+
+Salvo el material de terceros, las aportaciones originales de esta carpeta se publican bajo **CC0 1.0 Universal (Dominio Público)**:
+
+- Texto legal: https://creativecommons.org/publicdomain/zero/1.0/legalcode
+- Resumen: https://creativecommons.org/publicdomain/zero/1.0/deed.es
+
+## Material de terceros
+
+Cualquier material de terceros que exista o se incorpore en esta carpeta queda excluido de CC0 1.0 y se rige por su licencia o términos originales. La exclusión no concede permiso para redistribuirlo; los permisos o condiciones que falten deben verificarse antes de publicar.
+
+`templates/**` y `skills/project-documentation-audit/**` son las únicas excepciones CC0 1.0 a la licencia general CC BY 4.0 del repositorio. Ver el [`LICENSE`](../LICENSE) raíz y la decisión [`decisions/0006-licencias-por-material.md`](../decisions/0006-licencias-por-material.md).

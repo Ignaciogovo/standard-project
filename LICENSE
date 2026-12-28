@@ -1,21 +1,28 @@
-MIT License
+# Licencia de `standard-project`
+
+**Título:** `standard-project` (estándar, documentación y plantillas)
+**Autor:** Ignaciogovo
+**Fecha de esta licencia:** 2026-12-27
+**Licencia del contenido original no ejecutable:** Creative Commons Atribución 4.0 Internacional (CC BY 4.0)
+**Texto legal:** https://creativecommons.org/licenses/by/4.0/legalcode
+**Resumen:** https://creativecommons.org/licenses/by/4.0/deed.es
 
 Copyright (c) 2026 Ignaciogovo
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+## Alcance
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+Salvo las excepciones indicadas en este archivo, las aportaciones originales no ejecutables de este repositorio (documentación, textos, guías, workflows, decisiones y demás contenido no ejecutable) se publican bajo **CC BY 4.0**. Debe darse la atribución razonable al autor, incluir un enlace a la licencia e indicar si se hicieron cambios; no se permite impedir el ejercicio de los derechos concedidos por la licencia.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+## Excepciones y exclusiones
+
+1. **Plantillas (`templates/**`):** las aportaciones originales de esa carpeta se publican bajo **CC0 1.0 Universal** conforme a [`templates/LICENSE`](templates/LICENSE).
+2. **Skill funcional (`skills/project-documentation-audit/**`):** las aportaciones originales de esa carpeta se publican bajo **CC0 1.0 Universal** conforme a [`skills/project-documentation-audit/LICENSE`](skills/project-documentation-audit/LICENSE). El resto de `skills/` sigue la licencia general salvo indicación expresa.
+3. **Material de terceros:** queda **excluido** de esta licencia y se rige por su licencia y términos originales. Incluye, sin carácter exhaustivo, textos, normas, documentación, esquemas, marcas, datos, código o fragmentos de terceros citados, enlazados, descritos o adaptados en `guides/`, `templates/`, `skills/` y demás carpetas. Excluirlo no concede permiso ni derecho alguno para redistribuirlo; los permisos o condiciones que falten deben verificarse antes de publicar. Ver [`decisions/0006-licencias-por-material.md`](decisions/0006-licencias-por-material.md).
+4. **Código ejecutable futuro:** este repositorio no contiene código ejecutable en la v0.1. El código ejecutable que se incorpore en el futuro (scripts, validadores, adaptadores o automatizaciones) **no queda licenciado por este archivo**; se reserva para una licencia **MIT** que se añadirá cuando ese código exista, con aviso y versión propios.
+5. **Evidencia histórica y registros:** no se relicencian fuentes de terceros ni se altera contenido histórico; las aportaciones originales del material histórico conservado fuera de esta distribución quedan cubiertas por el alcance general solo en lo que sea obra original del autor y no esté excluido en el punto 3.
+
+## Nota sobre la licencia anterior
+
+Este archivo sustituye al `LICENSE` MIT anterior. La sustitución no revoca permisos MIT ya concedidos sobre copias obtenidas con anterioridad a este cambio; la versión que se etiquete en el futuro como `v0.1.0` se rige por este archivo. La decisión está registrada en [`decisions/0006-licencias-por-material.md`](decisions/0006-licencias-por-material.md) y explicada en [`README.md`](README.md) §6.
+
+Esta licencia no sustituye asesoramiento legal. CC BY 4.0 y CC0 1.0 se interpretan conforme a sus textos legales oficiales.
