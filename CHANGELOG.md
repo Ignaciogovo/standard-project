@@ -2,6 +2,23 @@
 
 Todos los cambios relevantes del estándar `standard-project` se documentan aquí. El formato sigue Keep a Changelog y el versionado sigue SemVer (ver `README.md` §4).
 
+## [Sin publicar] — Skills init/adopt y pilotos
+
+**Estado:** preparado el 2026-12-29 en rama de integración local. No fusionado, no etiquetado y no publicado. Versión propuesta orientativa: `0.2.0`, pendiente de validación del propietario y de prueba en su OpenCode/sandbox real. `VERSION` sigue en `0.1.0`.
+
+### Añadido
+
+- Skill `standard-project-init` para proyectos nuevos: entrevista por bloques, clasificación por riesgo, propuesta cerrada y creación mínima tras aprobación.
+- Skill `standard-project-adopt` para proyectos existentes: auditoría en solo lectura, priorización por riesgo y migración incremental por tandas aprobadas, validadas y reversibles.
+- Guía de integración OpenCode para enlazar ambas skills desde el clon del estándar sin copiarlas a cada proyecto.
+- Pilotos controlados L1, L2 simulado, existente de bajo riesgo con tanda reversible y fixture desordenada.
+- ADR-0007 propuesto sobre skills init/adopt y distribución para OpenCode.
+
+### Pendiente
+
+- Verificar descubrimiento e invocación en el OpenCode/sandbox real del propietario.
+- Validación final, fusión, versión y publicación solo con autorización expresa.
+
 ## [0.1.0] — Documentación completada y validada; cierre formal pendiente de versionado Git (no publicada)
 
 **Fecha de preparación:** 2026-12-26.

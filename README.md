@@ -41,8 +41,10 @@ No hay instalador, CLI, sincronización automática ni dependencias externas en 
 | [`templates/`](templates/) | Plantillas copiables: README, `AGENTS.md`, ADR, estado del proyecto, Definition of Done y Skill. |
 | [`workflows/`](workflows/) | Procedimientos: [`INIT`](workflows/INIT.md), [`AUDIT`](workflows/AUDIT.md), [`NORMALIZE`](workflows/NORMALIZE.md), [`VALIDATE`](workflows/VALIDATE.md), [`MAINTAIN`](workflows/MAINTAIN.md). |
 | [`validation/checklist.md`](validation/checklist.md) | Checklist manual CORE, niveles, documentación, seguridad, perfiles, trazabilidad, exenciones y gates. |
-| [`guides/`](guides/) | Guías no normativas: [`methodology.md`](guides/methodology.md), [`opencode.md`](guides/opencode.md), [`skills.md`](guides/skills.md). |
+| [`guides/`](guides/) | Guías no normativas: [`methodology.md`](guides/methodology.md), [`opencode.md`](guides/opencode.md), [`skills.md`](guides/skills.md), [`opencode-standard-project-skills.md`](guides/opencode-standard-project-skills.md) y [`pilotos-skills-2026-12-29.md`](guides/pilotos-skills-2026-12-29.md). |
 | [`skills/project-documentation-audit/SKILL.md`](skills/project-documentation-audit/SKILL.md) | Skill funcional opcional de solo lectura (ampliación autorizada de MVP-08, O-16). |
+| [`skills/standard-project-init/SKILL.md`](skills/standard-project-init/SKILL.md) | Skill opcional para proyectos nuevos: entrevista, clasificación L1/L2/L3 y creación mínima tras aprobación. |
+| [`skills/standard-project-adopt/SKILL.md`](skills/standard-project-adopt/SKILL.md) | Skill opcional para proyectos existentes: auditoría en solo lectura y migración por tandas aprobadas. |
 | [`decisions/`](decisions/README.md) | Registro vivo de decisiones (ADR), trazabilidad y [`procedencia`](decisions/provenance.md). |
 
 ## 4. Gobernanza, versionado y distribución
