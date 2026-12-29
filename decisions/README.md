@@ -15,6 +15,7 @@ Registro vivo de decisiones (ADR) y trazabilidad de `standard-project` v0.1. **N
 | [0004](0004-modelo-madurez-aclaraciones-propietario.md) | Aclaraciones del modelo de madurez aprobadas por el propietario (H-01, H-04, H-05.2) y limitaciones de trazabilidad | Aceptada | 2026-12-25 / formalizada 2026-12-26 | D-01, D-02, D-03, D-04; H-01, H-04, H-05.2; O-09 |
 | [0005](0005-definition-of-done-decisiones-propietario.md) | Decisiones del propietario sobre Definition of Done (D-06, D-07, D-08) | Aceptada | 2026-12-26 | D-06, D-07, D-08; MVP-07 |
 | [0006](0006-licencias-por-material.md) | Licencias por material y límites de redistribución de terceros | Aceptada por el propietario | 2026-12-27 | B-6; O-02/DR-14; autorización del propietario 2026-12-27 |
+| [0007](0007-skills-init-adopt-y-distribucion-opencode.md) | Skills `standard-project-init` y `standard-project-adopt` y distribución para OpenCode | Propuesta pendiente de validación final | 2026-12-29 | Plan de dos skills aprobado por el propietario; fases 1–6 |
 
 ## Decisiones pendientes (no se crean ADR aprobados)
 

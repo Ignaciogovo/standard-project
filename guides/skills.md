@@ -60,7 +60,7 @@ Se adopta una estructura sencilla, reconocible y portable basada en `SKILL.md`:
 
 En el repositorio del estándar:
 
-- `skills/<skill-id>/SKILL.md`: Skills transversales funcionales (por ahora, `project-documentation-audit`).
+- `skills/<skill-id>/SKILL.md`: Skills transversales funcionales (`project-documentation-audit`, `standard-project-init` y `standard-project-adopt`).
 - `templates/SKILL.md`: plantilla copiable para nuevas Skills.
 - `guides/skills.md`: esta guía.
 
@@ -225,4 +225,6 @@ Sin identificadores nuevos; los IDs normativos citados existen en `core/` y `pro
 
 - **Plantilla:** [templates/SKILL.md](../templates/SKILL.md) — copiar a `skills/<skill-id>/SKILL.md`.
 - **Skill funcional de ejemplo (solo lectura):** [skills/project-documentation-audit/SKILL.md](../skills/project-documentation-audit/SKILL.md).
-- **Adaptación OpenCode:** [guides/opencode.md](opencode.md).
+- **Proyecto nuevo:** [skills/standard-project-init/SKILL.md](../skills/standard-project-init/SKILL.md).
+- **Proyecto existente:** [skills/standard-project-adopt/SKILL.md](../skills/standard-project-adopt/SKILL.md).
+- **Adaptación OpenCode:** [guides/opencode.md](opencode.md) y [guides/opencode-standard-project-skills.md](opencode-standard-project-skills.md).
