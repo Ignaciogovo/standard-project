@@ -4,7 +4,7 @@ Todos los cambios relevantes del estándar `standard-project` se documentan aqu�
 
 ## [Sin publicar] — Skills init/adopt y pilotos
 
-**Estado:** preparado el 2026-12-29 en rama de integración local. No fusionado, no etiquetado y no publicado. Versión propuesta orientativa: `0.2.0`, pendiente de validación del propietario y de prueba en su OpenCode/sandbox real. `VERSION` sigue en `0.1.0`.
+**Estado:** preparado el 2026-12-29 en rama de integración local. No fusionado, no etiquetado y no publicado. El propietario decidió mantener `VERSION` en `0.1.0`; pendiente de prueba en su OpenCode/sandbox real.
 
 ### Añadido
 

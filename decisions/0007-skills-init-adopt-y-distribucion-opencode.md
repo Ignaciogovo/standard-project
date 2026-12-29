@@ -2,7 +2,7 @@
 
 - **Fecha:** 2026-12-29
 - **Estado:** propuesta preparada tras ejecutar las fases 3–6 del plan de skills; pendiente de validación final del propietario antes de fusionar, versionar o publicar.
-- **Referencias:** `skills/standard-project-init/SKILL.md`; `skills/standard-project-adopt/SKILL.md`; `guides/opencode-standard-project-skills.md`; `guides/pilotos-skills-2026-12-29.md`; ADR-0002; ADR-0006.
+- **Referencias:** `skills/standard-project-init/SKILL.md`; `skills/standard-project-adopt/SKILL.md`; `guides/opencode-standard-project-skills.md`; `validation/pilotos-skills-2026-12-29.md`; ADR-0002; ADR-0006.
 
 ## Contexto
 
@@ -30,4 +30,4 @@ Las fases 1 y 2 crearon `standard-project-init` y `standard-project-adopt` en mo
 
 - Positivas: un solo sitio que mantener; proyectos nuevos y existentes comparten modelo mental; migración existente protegida por auditoría y tandas; OpenCode es consumidor, no dependencia.
 - Negativas / riesgos: el descubrimiento en vivo en OpenCode v2.5.1 no quedó verificado en entorno temporal; sigue pendiente probarlo en el OpenCode/sandbox real del propietario. Los pilotos fueron controlados, no proyectos reales.
-- Seguimiento: validar en sandbox real, usar en un proyecto nuevo pequeño y en un existente de bajo riesgo, y solo después decidir versión —propuesta orientativa `0.2.0`— y si las skills merecen licencia propia.
+- Seguimiento: validar en sandbox real, usar en un proyecto nuevo pequeño y en un existente de bajo riesgo, manteniendo `VERSION` en `0.1.0` por decisión del propietario, y solo después valorar si las skills merecen licencia propia.
