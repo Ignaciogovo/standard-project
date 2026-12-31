@@ -1,6 +1,6 @@
 # Salida, aprobación y validación
 
-Referencia de `standard-project-init`. La fuente normativa sigue siendo `standard-project`: `workflows/INIT.md`, `workflows/VALIDATE.md`, `core/` y `validation/checklist.md`.
+Referencia de `standard-project-init`. La fuente normativa sigue siendo `standard-project`: `core/`, `core/documentation-system.md`, `workflows/VALIDATE.md` y `validation/checklist.md` en su parte aplicable. El vocabulario de estados de validación es el de `validation/checklist.md`; no se redefine aquí.
 
 ## 1. Propuesta previa a escribir
 
@@ -11,7 +11,9 @@ Usar este formato o uno equivalente que conserve todos los campos:
 
 - **Versión del estándar consultada:** standard-project vX.Y.Z
 - **Propietario responsable:** …
-- **Ruta destino propuesta:** …
+- **Naturaleza y dominio orientativo:** …
+- **Contexto `Cliente`:** … / no aplica
+- **Soporte y ubicación propuesta:** …
 - **Primer corte útil:** …
 
 ## Hechos, supuestos y decisiones abiertas
@@ -22,38 +24,28 @@ Usar este formato o uno equivalente que conserve todos los campos:
 
 ## Clasificación
 
-<tabla de ocho dimensiones>
-
-- Nivel base y refuerzos: …
-- Respuesta que determina el nivel: …
-- Perfiles opt-in: …
+- **Componente clasificado:** …
+- **Nivel base y refuerzos:** …
+- **Disparador o respuesta que determina el nivel:** …
+- **Reglas aplicables:** … (solo las que su disparador active)
+- **Perfiles opt-in:** … / ninguno
 
 ## Esqueleto mínimo propuesto
 
-```text
-<árbol exacto>
-```
+<Soporte, estructura y lugares exactos, sin imponer un tipo de proyecto>
 
 ## Archivos exactos
 
-| Archivo | Contenido | Plantilla o fuente |
+| Archivo o elemento | Contenido | Plantilla o fuente |
 |---|---|---|
 | … | … | … |
 
-## Comandos previstos
+## Gobierno, estado y comprobación
 
-- Arranque: …
-- Lint/formato: …
-- Tests: …
-- Verificación completa: …
-
-## Configuración, estado y gobierno
-
-- Configuración: …
-- Registro de estado: …
-- AGENTS.md: sí/no y motivo
-- Licencia/decisión: …
-- Estrategia de ramas: …
+- Registro de estado: … (según `core/documentation-system.md` y el nivel)
+- Agentes y permisos: … (según `guides/contrato-de-agentes.md`)
+- Licencia o decisión de uso: …
+- Cómo se comprueba el entregable: …
 - Acciones reservadas al propietario: …
 
 ## Qué no se hará en esta fase
@@ -62,9 +54,10 @@ Usar este formato o uno equivalente que conserve todos los campos:
 
 ## Validación y permisos
 
-- Comandos que se pediría ejecutar: …
-- Red/instalación/recursos externos: …
-- Git: sin commit/push/merge salvo autorización separada
+- Comprobaciones previstas: …
+- Comandos que se pediría ejecutar: … / ninguno
+- Red, instalación o recursos externos: …
+- Operaciones Git o de publicación: ninguna sin autorización separada
 
 ## Riesgos, deuda y exenciones candidatas
 
@@ -75,57 +68,46 @@ Usar este formato o uno equivalente que conserve todos los campos:
 Aprobar esta propuesta, corregirla o reducir el alcance.
 ~~~
 
-La propuesta no debe prometer comandos que todavía no existan. Si un comando depende de instalar dependencias o generar el proyecto con una herramienta externa, decirlo y pedir autorización específica.
+La propuesta no debe prometer comandos, herramientas ni carpetas que todavía no existan. Si algo depende de instalar dependencias, generar con una herramienta externa o acceder a red, decirlo y pedir autorización específica.
 
 ## 2. Puerta de aprobación
 
 Antes de escribir, el propietario debe aprobar como mínimo:
 
-- ruta destino;
-- nivel y perfiles;
-- archivos exactos;
-- comandos que se ejecutarán;
+- soporte y ubicación destino;
+- naturaleza, nivel, reglas aplicables y perfiles;
+- archivos o elementos exactos;
+- comandos que se ejecutarán y permisos necesarios;
 - instalación de dependencias o acceso a red, si aplica;
-- licencia/decisión y estrategia de ramas;
+- licencia o decisión de uso y gobierno de agentes;
 - exclusiones de la fase.
 
-Si el propietario corrige una parte, actualizar la propuesta y volver a pedir aprobación sobre el alcance cambiado. No interpretar un «vale» a la clasificación como permiso para crear archivos.
+Si el propietario corrige una parte, actualizar la propuesta y volver a pedir aprobación sobre el alcance cambiado. No interpretar un «vale» a la clasificación o a la entrevista como permiso para crear archivos.
 
 ## 3. Creación
 
-- Crear solo lo aprobado.
-- Adaptar plantillas con datos reales y eliminar comentarios de uso/marcadores.
-- No copiar reglas CORE ni de perfiles dentro del proyecto.
-- No crear carpetas vacías para el futuro.
-- No sobrescribir archivos existentes fuera de lo aprobado.
+- Crear solo lo aprobado, en el soporte autorizado.
+- Adaptar plantillas con datos reales y eliminar comentarios de uso y marcadores.
+- No copiar reglas CORE ni de perfiles dentro del proyecto; referenciar la versión del estándar.
+- No crear carpetas vacías para el futuro ni estructura especulativa.
+- No sobrescribir trabajo existente fuera de lo aprobado.
 - No incluir secretos reales ni datos personales innecesarios.
 - Si surge una decisión nueva de arquitectura, coste, seguridad o licencia, detenerse y preguntar.
 
 ## 4. Validación
 
-Seguir `WF-VALIDATE` y el checklist en proporción al nivel.
+Seguir `WF-VALIDATE` y `validation/checklist.md` en su parte aplicable, en proporción al nivel. Comprobaciones mínimas, adaptadas al soporte:
 
-Comprobaciones mínimas:
+1. Lo creado coincide exactamente con la propuesta aprobada.
+2. El estado único o registro equivalente permite retomar el proyecto y declara versión del estándar, nivel, reglas aplicables, perfiles, deuda y próximo paso en la medida que exija el nivel.
+3. La documentación o entrada del proyecto es veraz y está acorde con lo que existe.
+4. Las decisiones y reglas aplicables al nivel efectivo tienen evidencia o estado motivado; las que no aplican quedan como `No aplica`.
+5. No hay secretos, datos personales innecesarios ni elementos no previstos.
+6. Los comandos o comprobaciones documentados existen o están declarados como pendientes; los ejecutados tienen autorización y resultado registrado.
+7. `AGENTS.md` o instrucciones de agentes, si aplican, coinciden con los permisos y límites reales.
+8. No se crearon recursos externos, commits, despliegues ni publicaciones no autorizados.
 
-1. Árbol creado coincide con la propuesta aprobada.
-2. README contiene propósito, requisitos, ejecución, configuración, tests y licencia/decisión.
-3. Registro de estado declara versión del estándar, nivel, dimensiones, perfiles, exenciones/deuda y próximo paso.
-4. `.gitignore` cubre artefactos generados y secretos locales.
-5. `.env.example`, si existe, no contiene valores reales.
-6. Dependencias están declaradas/fijadas o se declara que no hay dependencias externas.
-7. Comandos documentados existen; los que se ejecuten tienen autorización y resultado registrado.
-8. `AGENTS.md`, si aplica, coincide con comandos, límites y nivel.
-9. No se crearon recursos externos, commits ni despliegues no autorizados.
-
-Estados por requisito:
-
-- `Cumple`: evidencia suficiente.
-- `No cumple`: brecha confirmada.
-- `Exento`: exención registrada y aprobada.
-- `No aplica`: condición de aplicación ausente, con motivo.
-- `Pendiente de evidencia`: no comprobado todavía.
-
-Un plan aprobado o deuda registrada no convierte un `No cumple` en `Cumple`.
+Registrar cada requisito con los estados de `validation/checklist.md` y evidencia o motivo. Un plan aprobado o una deuda registrada no convierte un `No cumple` en `Cumple`.
 
 ## 5. Informe de entrega
 
@@ -134,22 +116,21 @@ Un plan aprobado o deuda registrada no convierte un `No cumple` en `Cumple`.
 
 - Versión del estándar: …
 - Nivel y perfiles: …
-- Ruta: …
+- Soporte: …
 
-## Archivos creados
+## Elementos creados
 
 - …
 
 ## Validación
 
-| Requisito | Estado | Evidencia |
+| Requisito | Estado | Evidencia o motivo |
 |---|---|---|
-| CORE-01 | … | … |
 | … | … | … |
 
-## Comandos ejecutados
+## Comprobaciones ejecutadas
 
-- `<comando>` — resultado
+- `<comando o comprobación>` — resultado
 
 ## Brechas, deuda y riesgos residuales
 
@@ -157,7 +138,7 @@ Un plan aprobado o deuda registrada no convierte un `No cumple` en `Cumple`.
 
 ## No realizado
 
-- Sin commit/push/merge/despliegue salvo que se indique autorización y evidencia.
+- …
 
 ## Próximo paso recomendado
 
@@ -168,11 +149,11 @@ Un plan aprobado o deuda registrada no convierte un `No cumple` en `Cumple`.
 
 Detenerse y pedir intervención humana si:
 
-- la ruta destino contiene trabajo no previsto;
+- el soporte destino contiene trabajo no previsto;
 - falta el estándar localizado o su versión no puede verificarse;
-- aparece un secreto real;
+- aparece un secreto real o un dato personal fuera de alcance;
 - la clasificación sube por datos, exposición o seguridad no contemplados;
 - hay que instalar dependencias, acceder a red o crear recursos externos sin aprobación;
 - la licencia o el uso de datos personales requiere decisión legal;
-- un comando de validación puede escribir, borrar o tocar producción;
+- una comprobación puede escribir, borrar o tocar producción;
 - lo creado no coincide con lo aprobado.

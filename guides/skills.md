@@ -2,7 +2,7 @@
 
 **Estado:** guía explicativa de la v0.1; **no crea obligaciones nuevas ni reglas propias**. Las Skills son **opcionales en todos los niveles** y no son requisito de L1, L2 ni L3. Las obligaciones aplicables son las de [core/core-rules.md](../core/core-rules.md), [core/maturity-model.md](../core/maturity-model.md) y los perfiles adoptados.
 **Alcance:** proyectos que adoptan el estándar y el propio repositorio `standard-project`; cualquier agente compatible con el formato abierto `SKILL.md`.
-**Relación:** el contrato portable del proyecto es `AGENTS.md` ([templates/AGENTS.md](../templates/AGENTS.md)); la adaptación a OpenCode está en [guides/opencode.md](opencode.md). La plantilla de Skill es [templates/SKILL.md](../templates/SKILL.md) y la Skill funcional de ejemplo es [skills/project-documentation-audit/SKILL.md](../skills/project-documentation-audit/SKILL.md).
+**Relación:** el contrato portable del proyecto es `AGENTS.md` ([templates/AGENTS.md](../templates/AGENTS.md)); el contrato común para cualquier agente está en [guides/contrato-de-agentes.md](contrato-de-agentes.md); la adaptación a OpenCode está en [guides/opencode.md](opencode.md). La plantilla de Skill es [templates/SKILL.md](../templates/SKILL.md) y la Skill funcional de ejemplo es [skills/project-documentation-audit/SKILL.md](../skills/project-documentation-audit/SKILL.md).
 **Procedencia:** ver [decisions/provenance.md](../decisions/provenance.md); [CORE-10](../core/core-rules.md); `L2-08` y `L3-07` en [core/maturity-model.md](../core/maturity-model.md); [core/documentation-system.md](../core/documentation-system.md) §15 (contexto de agentes; regula `AGENTS.md`, no Skills); decisiones I-1, I-2, I-4, I-7.
 
 > **Alcance de esta guía:** el diseño original (DR-10) dejaba las Skills funcionales fuera del MVP. La incorporación de la arquitectura, plantilla, guía y Skill de ejemplo en MVP-08 responde al encargo expreso del propietario y no modifica CORE ni el modelo de madurez; queda registrada como observación de trazabilidad en el registro de construcción del estándar.
@@ -143,11 +143,7 @@ Principios:
 - **Mínimo privilegio:** por defecto lo no declarado no se permite; una Skill de auditoría o análisis no debe escribir ni ejecutar.
 - **Una Skill no otorga permisos:** que una Skill describa una acción no significa que el agente pueda ejecutarla. Los permisos efectivos los impone la herramienta y, si aplica, la aprobación humana.
 - **Separar lectura, escritura y ejecución:** no mezclar permisos en una misma capacidad genérica.
-- **Nivel de madurez del proyecto:** la Skill se usa dentro de los límites del nivel efectivo (L1/L2/L3). No puede rebajarlos ni ampliarlos:
-  - L1: leer/proponer; escribir, ejecutar, red e instalación con confirmación; acciones destructivas siempre preguntar.
-  - L2: editar/ejecutar en local dentro del alcance; red, instalación, borrado, push y merge requieren confirmación.
-  - L3: entorno aislado, sin credenciales de producción, red según política del entorno, auditoría y aprobación humana para merge/despliegue.
-  La matriz de referencia está en [guides/opencode.md](opencode.md) §4.5, que la resume para OpenCode.
+- **Nivel de madurez del proyecto:** la Skill se usa dentro de los límites del nivel efectivo (L1/L2/L3). No puede rebajarlos ni ampliarlos. La matriz canónica de autonomía por nivel está en [guides/contrato-de-agentes.md](contrato-de-agentes.md) §4; para OpenCode, ver [guides/opencode.md](opencode.md).
 - **Secretos fuera del contexto:** prohibido leer o incluir secretos y datos sensibles en entradas, salidas o ejemplos.
 - **Escalado:** indicar que si se necesita una operación fuera de alcance, la Skill se detiene, lo explica y solicita intervención humana.
 
@@ -188,6 +184,7 @@ No hay validadores automáticos en la v0.1; la validación es manual y proporcio
 ## 11. Cómo adaptarla a distintos agentes
 
 - El contenido portable vive en `SKILL.md` (frontmatter `name`/`description`, cuerpo Markdown y archivos de apoyo relativos).
+- El contrato común para cualquier agente está en [guides/contrato-de-agentes.md](contrato-de-agentes.md); las Skills lo referencian por remisión sin duplicarlo.
 - Las particularidades de cada agente (rutas de descubrimiento, configuración de permisos, campos de frontmatter específicos, comandos de invocación) van en el **adaptador** o guía del agente, no en la Skill portable.
 - Para OpenCode, ver [guides/opencode.md](opencode.md): resume el descubrimiento de Skills, la configuración de permisos por nivel y remite a la documentación oficial de la versión instalada.
 - La portabilidad real entre herramientas no se afirma sin prueba comparativa (decisión I-2/R-5). Documentar qué se ha probado y qué queda pendiente.
@@ -212,9 +209,9 @@ Sin identificadores nuevos; los IDs normativos citados existen en `core/` y `pro
 
 | Bloque | Reglas y documentos públicos | Decisiones | Necesidades |
 |---|---|---|---|
-| Qué es una Skill, cuándo crearla y arquitectura portable (§1, §3, §4, §10) | `core/documentation-system.md` §15; CORE-10; L2-08; L3-07; `guides/opencode.md` §4.5 | I-4, I-2, I-7 | N-14, N-24 |
+| Qué es una Skill, cuándo crearla y arquitectura portable (§1, §3, §4, §10) | `core/documentation-system.md` §15; CORE-10; L2-08; L3-07; matriz canónica en `guides/contrato-de-agentes.md` §4 | I-4, I-2, I-7; ADR-0012 | N-14, N-24 |
 | Diferencias AGENTS/Skills/MCP/Workflows (§2) | `core/documentation-system.md` §15; CORE-10; L2-08 | I-3, I-4 | N-14, N-09 |
-| Diseño, entradas/salidas, permisos, validación, mantenimiento y seguridad (§5–§12) | `core/documentation-system.md` §15; CORE-03, CORE-09, CORE-10; L2-08, L3-07; `guides/opencode.md` §4 | I-1, I-4, I-7 | N-09, N-10, N-14, N-24 |
+| Diseño, entradas/salidas, permisos, validación, mantenimiento y seguridad (§5–§12) | `core/documentation-system.md` §15; CORE-03, CORE-09, CORE-10; L2-08, L3-07; `guides/contrato-de-agentes.md` §4; `guides/opencode.md` §4 | I-1, I-4, I-7; ADR-0012 | N-09, N-10, N-14, N-24 |
 | Plantilla y Skill de ejemplo | `templates/SKILL.md`; `skills/project-documentation-audit/SKILL.md` | I-4 | N-14 |
 
 **Nota de trazabilidad:** el diseño original no asignaba una necesidad `N-*` específica a Skills funcionales y DR-10 excluía Skills del MVP. No se inventan necesidades ni decisiones; la incorporación se registra como decisión del propietario en el encargo de MVP-08 y como observación en el registro de construcción del estándar.

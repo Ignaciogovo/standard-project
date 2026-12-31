@@ -1,6 +1,6 @@
 <!--
 Plantilla de AGENTS.md — MVP-08 (v0.1)
-Plantilla de apoyo: no crea obligaciones nuevas. Contrato portable del proyecto; se apoya en CORE-09, CORE-10, L2-08 (regla titular) y L3-07.
+Plantilla de apoyo: no crea obligaciones nuevas. Contrato portable del proyecto; se apoya en CORE-09, CORE-10, L2-08 (regla titular) y L3-07. El contrato común para cualquier agente está en guides/contrato-de-agentes.md; esta plantilla solo instancia el contrato del proyecto.
 
 Cómo usarla:
 - Si se usan agentes: L2/L3 es obligatorio; en L1 es recomendado. Si no se usan agentes, no aplica (se registra) y no se crea este archivo.
@@ -19,7 +19,7 @@ Cómo usarla:
 
 # AGENTS.md — <Nombre del proyecto>
 
-> Contrato breve y declarativo del proyecto para agentes. Las obligaciones normativas están en CORE, en el modelo de madurez y en los perfiles adoptados; este archivo no las duplica ni crea reglas nuevas.
+> Contrato breve y declarativo del proyecto para agentes. Las obligaciones normativas están en CORE, en el modelo de madurez y en los perfiles adoptados; este archivo no las duplica ni crea reglas nuevas. El contrato común para cualquier agente es `guides/contrato-de-agentes.md` del estándar.
 
 ## Propósito y contexto
 
@@ -37,13 +37,15 @@ Cómo usarla:
 
 ## Comandos, validación y pruebas
 
+<!-- Condicional: solo si el proyecto tiene comandos o pruebas que ejecutar. Si no los hay, escribe «no hay comandos» o «no aplica» y explica el motivo; no presupongas Git, Docker, tests ni CI. -->
+
 - **Arranque:** <comando exacto o «no definido»>
 - **Tests:** <comando exacto, o «no hay tests» + motivo>
 - **Lint / formato:** <comando exacto, o «no aplica» + motivo>
 - **Verificación completa:** <comando exacto o «no definido»>
 - <Qué comprobaciones o puertas de calidad debe ejecutar el agente antes de proponer un cambio; enlaza la regla aplicable sin copiarla.>
 
-<!-- Los comandos deben existir y coincidir con el README. Si no existen, no inventes ninguno. -->
+<!-- Los comandos deben existir y coincidir con la entrada o README. Si no existen, no inventes ninguno. -->
 
 ## Reglas y convenciones
 
@@ -57,7 +59,7 @@ Cómo usarla:
 
 ## Documentación
 
-- <Dónde vive el estado canónico: sección «Nivel y estado» del README en L1, o `docs/state.md` en L2/L3.>
+- <Dónde vive el estado canónico: sección «Nivel y estado» del README en L1, o `docs/state.md` / registro equivalente único y localizable en L2/L3.>
 - <Qué documentación debe actualizarse cuando cambian comandos, arquitectura, configuración o decisiones; no crear documentos que no correspondan.>
 - <Enlaces a README, estado, arquitectura, ADR y documentación relevante en lugar de copiarlos.>
 
@@ -115,6 +117,6 @@ Cómo usarla:
 ## Enlaces
 
 - [README](README.md)
-- <Registro de estado: sección «Nivel y estado» del README en L1, o `docs/state.md` en L2/L3>
+- <Registro de estado: sección «Nivel y estado» del README en L1, o `docs/state.md` / registro equivalente único y localizable en L2/L3>
 - <Arquitectura, ADR, documentación técnica, perfiles o guías aplicables, solo si existen>
 - <Documentación de operación o seguridad relevante, solo si existe>

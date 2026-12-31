@@ -12,7 +12,7 @@ Cómo usarla:
 4. Elimina este comentario y las notas de uso al copiar la plantilla.
 5. No copies guías extensas ni el registro de estado de L2/L3: enlaza a docs/ (fuente única).
 6. Si existe un archivo LICENSE válido, no dupliques la licencia en el README.
-Aplica a L1, L2 y L3. El mínimo obligatorio (CORE-02/CORE-08) es propósito, requisitos, ejecución, configuración y tests; la decisión de licencia debe quedar documentada en un `LICENSE` válido o en el README. El resto se adapta al nivel y al proyecto.-->
+Aplica a L1, L2 y L3. El mínimo obligatorio (CORE-02/CORE-08) es que la entrada sea veraz y localizable: propósito, requisitos, ejecución/uso, configuración y tests **solo cuando existan**; la decisión de licencia debe quedar documentada en un `LICENSE` válido o en el README. No presupone Git, Docker, tests ni CI: elimina o marca «no aplica» los bloques que no correspondan al proyecto. El resto se adapta al nivel y al proyecto.-->
 
 # <Nombre del proyecto>
 
@@ -20,12 +20,12 @@ Aplica a L1, L2 y L3. El mínimo obligatorio (CORE-02/CORE-08) es propósito, re
 
 <Qué resuelve el proyecto en una o dos frases.>
 
-## Requisitos [Obligatorio — CORE-02]
+## Requisitos [Condicional: si hay dependencias — CORE-02]
 
-- <Lenguaje y versión, dependencias del sistema o servicios necesarios.>
+- <Lenguaje y versión, dependencias del sistema, materiales o servicios necesarios.>
 - <Si no hay dependencias externas, indícalo.>
 
-## Ejecución [Obligatorio — CORE-02]
+## Ejecución / uso [Condicional: si el proyecto se usa o ejecuta — CORE-02]
 
 ```text
 <Comando exacto para arrancar el proyecto>
@@ -33,19 +33,19 @@ Aplica a L1, L2 y L3. El mínimo obligatorio (CORE-02/CORE-08) es propósito, re
 
 <Solo los comandos que existan y sean ejecutables. No incluyas comandos que no funcionen.>
 
-## Configuración [Obligatorio — CORE-02, CORE-03]
+## Configuración [Condicional: si hay configuración — CORE-02, CORE-03]
 
-<Si requiere configuración: describe las variables o archivos necesarios y enlaza a `.env.example` o al ejemplo equivalente sin valores reales.>
+<Si requiere configuración: describe las variables, archivos o ajustes necesarios y enlaza a `.env.example` o al ejemplo equivalente sin valores reales.>
 
 <Si no requiere configuración: escribe «No requiere configuración».>
 
-## Tests [Obligatorio — CORE-02, CORE-06]
+## Tests [Condicional: solo si hay código o pruebas — CORE-02, CORE-06]
 
 ```text
-<Comando exacto para ejecutar las pruebas>
+<Comando exacto para ejecutar las pruebas, solo si existe>
 ```
 
-<Si no hay tests: escribe «No hay tests» y explica el motivo (ejemplo orientativo: script lineal o prototipo).>
+<Si no hay tests: escribe «No hay tests» o «No aplica: no hay código» y explica el motivo.>
 
 ## Licencia / decisión [Obligatorio decidir y documentar — CORE-08]
 
@@ -54,20 +54,21 @@ Aplica a L1, L2 y L3. El mínimo obligatorio (CORE-02/CORE-08) es propósito, re
 
 ## Nivel y estado (solo L1) [Recomendado; el registro de exenciones es obligatorio si existen exenciones — C-3, C-5/DR-05]
 
-<!-- En L2/L3 no copies esta sección: el registro canónico vive en docs/state.md y aquí solo se enlaza. -->
+<!-- En L2/L3 no copies esta sección: el registro único vive en docs/state.md o en un registro equivalente único y localizable, y aquí solo se enlaza. -->
 
 - Fecha: <YYYY-MM-DD>
 - Versión del estándar aplicada: <vX.Y.Z>
 - Clasificación de las ocho dimensiones y nivel: <recomendado; incluye el nivel base y justificación breve de dimensiones medias/altas>
-- Perfiles adoptados: <lista o «ninguno»>
+- Dominios orientativos y contexto Cliente (si existe): <opcional>
+- Tecnologías activadas (perfiles adoptados): <lista o «ninguno»>
 - Exenciones: <«ninguna» o registro con ID, regla, motivo, alcance, alternativa/mitigación, fecha y revisión, aprobador y campos adicionales que correspondan>
 - Próximo paso: <qué sigue>
 
 ## Documentación adicional [Recomendado]
 
-<!-- Incluye solo enlaces a documentos que existan. En L2/L3 enlaza docs/state.md y no copies su tabla. -->
+<!-- Incluye solo enlaces a documentos que existan. En L2/L3 enlaza el registro único de estado y no copies su tabla. -->
 
-- Estado y nivel (L2/L3): <enlace a `docs/state.md`>
+- Estado y nivel (L2/L3): <enlace a `docs/state.md` o al registro equivalente único y localizable>
 - Arquitectura: <enlace si existe>
 - Decisiones (ADR): <enlace si existe>
 - Operación: <enlace si existe>

@@ -40,8 +40,8 @@ Diez etapas repetibles. La tabla describe un **flujo orientativo de trabajo** pa
 
 | # | Etapa | Qué se hace y aplicación por nivel | Respaldo normativo / evidencia |
 |---|---|---|---|
-| 1 | **Inicio** | Definir propósito, alcance mínimo, requisitos, licencia/decisión, clasificación de riesgo por componente (8 dimensiones) y nivel —en L1, la clasificación y su registro son prácticas recomendadas, no obligaciones documentales generales—; preparar higiene del repositorio. Aplica en L1 (versión ligera), L2 y L3 con la profundidad documental del nivel. | `CORE-01`…`CORE-04`, `CORE-08`; clasificación y registro en [core/maturity-model.md](../core/maturity-model.md) §3–§4, §9; `WF-INIT` (`workflows/INIT.md`). Evidencia: README, `.gitignore`, licencia/decisión; en L1, registro de nivel/estado recomendado en la sección «Nivel y estado» del README si se registra (sin documentación de estado adicional); en L2/L3, `docs/state.md` con los campos de §9; exenciones conforme a §8 si existen. |
-| 2 | **Análisis** | Entender problema, datos que trata, usuarios/exposición, límites de confianza y dependencias; en proyectos existentes, inventariar estado y deuda. L1: basta notas/estado para cambios no triviales. L2: análisis para cambios no triviales. L3: análisis con riesgos y datos documentados; inventario de datos/riesgos si aplica. | `CORE-03`, `CORE-04`, `CORE-07`; dimensiones en [core/maturity-model.md](../core/maturity-model.md) §3 y deuda en §10; `WF-AUDIT` (`workflows/AUDIT.md`) en existentes. Evidencia: notas, plan breve o inventario; en L3, inventario de datos/riesgos si aplica. |
+| 1 | **Inicio** | Definir propósito, alcance mínimo, requisitos, licencia/decisión, clasificación de riesgo por componente (8 dimensiones) y nivel —en L1, la clasificación y su registro son prácticas recomendadas, no obligaciones documentales generales—; preparar higiene del repositorio. Aplica en L1 (versión ligera), L2 y L3 con la profundidad documental del nivel. | `CORE-01`…`CORE-04`, `CORE-08`; clasificación y registro en [core/maturity-model.md](../core/maturity-model.md) §3–§4, §9; skill `standard-project-init` (procedimiento de inicio). Evidencia: README o entrada equivalente, `.gitignore` si hay Git, licencia/decisión; en L1, registro de nivel/estado recomendado en la sección «Nivel y estado» del README si se registra (sin documentación de estado adicional); en L2/L3, `docs/state.md` o registro equivalente único y localizable con los campos de §9; exenciones conforme a §8 si existen. |
+| 2 | **Análisis** | Entender problema, datos que trata, usuarios/exposición, límites de confianza y dependencias; en proyectos existentes, inventariar estado y deuda. L1: basta notas/estado para cambios no triviales. L2: análisis para cambios no triviales. L3: análisis con riesgos y datos documentados; inventario de datos/riesgos si aplica. | `CORE-03`, `CORE-04`, `CORE-07`; dimensiones en [core/maturity-model.md](../core/maturity-model.md) §3 y deuda en §10; auditoría en solo lectura de la skill `standard-project-adopt` en existentes. Evidencia: notas, plan breve o inventario; en L3, inventario de datos/riesgos si aplica. |
 | 3 | **Planificación** | Decidir alcance del cambio, enfoque, pruebas necesarias, riesgos y criterios de cierre. Usar ronda o plan breve; SDD ligero **opcional** (I-5) solo en cambios medios/grandes de L2/L3. L1: recomendado; cuando el cambio toca lógica no trivial o seguridad, el diseño lo considera necesario (orientación sin regla propia con ID, apoyada en `CORE-06`/`CORE-07`). L2/L3: se aplica a cambios no triviales. | Práctica de guía apoyada en `CORE-06`, `CORE-07`, `CORE-08`, `L2-04`/`L3-02` y en el estado (`L2-09`/`L3-01`). Evidencia: ronda/plan breve o descripción del cambio. |
 | 4 | **Diseño** | Elegir solución y arquitectura proporcional; registrar decisiones significativas en ADR. L1: ADR recomendado solo si hay decisiones relevantes. L2: ADR para decisiones significativas y arquitectura breve (`L2-03`). L3: ADR obligatorio y arquitectura/riesgos actualizados (`L3-01`). | `L2-03`, `L3-01`; `CORE-07` en límites de confianza. Evidencia: ADR/MADR, diagrama o esquema, decisión registrada. Plantillas: [ADR](../templates/ADR.md), [README](../templates/README.md). |
 | 5 | **Implementación** | Cambios pequeños y legibles, en rama corta o principal según la estrategia documentada; código/configuración/documentación en el mismo cambio cuando corresponda; actualizar pruebas. | `CORE-04`, `CORE-05`, `CORE-06`, `CORE-08`; flujo de cambios en `L2-04`/`L3-02`. Evidencia: commits atómicos, diff revisable, salida de comandos. |
@@ -58,9 +58,9 @@ Diez etapas repetibles. La tabla describe un **flujo orientativo de trabajo** pa
 - Las etapas 1–10 describen un **flujo orientativo de trabajo**; no constituyen una cascada ni una secuencia obligatoria de compuertas.
 - Pueden combinarse, solaparse u omitirse cuando no resulten aplicables. En cambios pequeños, las etapas 2–4 pueden caber en el estado o en la descripción del cambio y las etapas 6–7 ejecutarse en el mismo ciclo de validación.
 - Las evidencias se producen cuando correspondan según `CORE`, el nivel efectivo y los perfiles adoptados; **no se exige generar una evidencia ni un documento por cada etapa**.
-- En un proyecto vivo, las etapas se repiten por cambios y rondas. Como orientación, un proyecto nuevo suele partir de 1→5 y uno existente suele entrar por `AUDIT` (etapa 2) y avanzar con `NORMALIZE` y cambios incrementales, sin que el orden ni la omisión de etapas funcione como compuerta de proceso.
+- En un proyecto vivo, las etapas se repiten por cambios y rondas. Como orientación, un proyecto nuevo suele partir de 1→5 y uno existente suele entrar por la auditoría en solo lectura de la skill `standard-project-adopt` (etapa 2) y avanzar con su migración por tandas y cambios incrementales, sin que el orden ni la omisión de etapas funcione como compuerta de proceso.
 - La continuidad de §1.4 sigue siendo un criterio orientativo y no añade controles de proceso.
-- Los workflows materializan las etapas repetibles: `WF-INIT` (1), `WF-AUDIT` (2), `WF-NORMALIZE` (2–7), `WF-VALIDATE` (6), `WF-MAINTAIN` (7/9) y `WF-UPDATE` (10, solo estándar y detalle en V1). No crean controles de proceso nuevos ni exigen un documento de transición.
+- Los workflows materializan las etapas repetibles de validación y mantenimiento: `WF-VALIDATE` (6), `WF-MAINTAIN` (7/9) y `WF-UPDATE` (10, solo estándar y detalle en V1); el inicio (etapa 1) y la adopción de existentes (etapas 2–7) corresponden a las skills `standard-project-init` y `standard-project-adopt`. No crean controles de proceso nuevos ni exigen un documento de transición.
 
 ---
 
@@ -68,14 +68,14 @@ Diez etapas repetibles. La tabla describe un **flujo orientativo de trabajo** pa
 
 ### 3.1 Proyecto nuevo
 
-1. `WF-INIT` (`workflows/INIT.md`): clasificar (en L1, clasificación y registro recomendados), crear esqueleto mínimo de repositorio, README, `.gitignore`, licencia o decisión, `.env.example` si aplica, estrategia de ramas, comandos de calidad y `AGENTS.md` únicamente si se usan agentes. Sin agentes no aplica; con agentes en L1 es recomendado y con agentes en L2/L3 es obligatorio conforme a `CORE-10` y `L2-08`. La mera previsión de utilizar agentes en el futuro no activa la obligación.
+1. Skill `standard-project-init`: clasificar (en L1, clasificación y registro recomendados), crear el esqueleto mínimo adaptado al soporte (README o entrada equivalente, `.gitignore` si hay Git, licencia o decisión, `.env.example` si aplica, estrategia de ramas si hay Git, comandos de calidad si hay código) y `AGENTS.md` únicamente si se usan agentes. Sin agentes no aplica; con agentes en L1 es recomendado y con agentes en L2/L3 es obligatorio conforme a `CORE-10` y `L2-08`. La mera previsión de utilizar agentes en el futuro no activa la obligación.
 2. Definir el primer cambio y validarlo según el nivel.
 3. No crear carpetas ni documentos para funcionalidades futuras: solo lo que existe.
 
 ### 3.2 Proyecto existente (B-4)
 
-1. **Auditoría inicial en modo solo lectura** (`WF-AUDIT`): no modifica, no commitea, no reescribe historial. Identifica nivel, brechas, secretos, trabajo fuera de Git y deuda.
-2. El propietario prioriza y autoriza el alcance de `WF-NORMALIZE`.
+1. **Auditoría inicial en modo solo lectura** (skill `standard-project-adopt`): no modifica, no commitea, no reescribe historial. Identifica nivel, brechas, secretos, trabajo fuera de control de versiones y deuda.
+2. El propietario prioriza y autoriza el alcance de la migración por tandas de `standard-project-adopt`.
 3. Normalización incremental: primero lo que evita pérdida o fuga (rotar secretos, commitear trabajo, backups), después higiene y CORE, después requisitos del nivel.
 4. Toda **deuda previa** que no se aborde en el momento se registra en el estado con impacto y siguiente paso; no se oculta. El registro de deuda no equivale a cumplimiento ni sustituye una exención cuando un requisito aplicable no se cumple ([core/maturity-model.md](../core/maturity-model.md) §10).
 5. Los cambios nuevos cumplen el estándar desde el primer momento.
@@ -209,27 +209,27 @@ Las aprobaciones humanas exigidas por `CORE-09` y `CORE-10` no pueden ser sustit
 
 ## 9. Relación con workflows, validación y perfiles
 
-- La metodología dice **qué actividades** corresponden a cada etapa y nivel; los workflows de `workflows/` dicen **cómo ejecutarlas paso a paso** (`INIT`, `AUDIT`, `NORMALIZE`, `VALIDATE`, `MAINTAIN`; `UPDATE` queda en V1); el sistema de validación y `validation/checklist.md` dicen **cómo comprobar** el cumplimiento y qué evidencia dejan.
+- La metodología dice **qué actividades** corresponden a cada etapa y nivel; los workflows de `workflows/` dicen **cómo ejecutar** la validación y el mantenimiento (`VALIDATE`, `MAINTAIN`; `UPDATE` queda en V1); las skills `standard-project-init` y `standard-project-adopt` guían el inicio y la adopción; el sistema de validación y `validation/checklist.md` dicen **cómo comprobar** el cumplimiento y qué evidencia dejan.
 - **No se duplican reglas ni obligaciones:** las obligaciones concretas están en [core/core-rules.md](../core/core-rules.md), [core/maturity-model.md](../core/maturity-model.md) y los perfiles adoptados. Los workflows y el checklist citan reglas existentes y no crean requisitos nuevos.
 - Los perfiles tecnológicos son opt-in: solo se consultan y aplican si el proyecto declara adoptar y usar esa tecnología; ninguno obliga a adoptar Docker, PostgreSQL, SQL Server u otra herramienta que no se usa.
 - La puerta de calidad y las comprobaciones de L2/L3 pueden evidenciarse con CI si existe o con comandos locales registrados; la ausencia de CI no exime de la puerta de calidad.
 
 | Etapa del ciclo | Workflow principal |
 |---|---|
-| 1 Inicio | `WF-INIT` (`workflows/INIT.md`) |
-| 2 Análisis | `WF-AUDIT` (`workflows/AUDIT.md`) |
-| 3–7 Planificación a documentación | `WF-NORMALIZE` (`workflows/NORMALIZE.md`) en existentes o flujo normal de cambio, con `WF-VALIDATE` (`workflows/VALIDATE.md`) |
+| 1 Inicio | Skill `standard-project-init` |
+| 2 Análisis | Skill `standard-project-adopt` (auditoría en solo lectura) |
+| 3–7 Planificación a documentación | Skill `standard-project-adopt` (migración por tandas aprobadas) en existentes o flujo normal de cambio, con `WF-VALIDATE` (`workflows/VALIDATE.md`) |
 | 8 Entrega | Metodología y aprobaciones humanas; `WF-VALIDATE` como compuerta |
 | 9 Mantenimiento | `WF-MAINTAIN` (`workflows/MAINTAIN.md`) |
 | 10 Evolución | Cambio de nivel/alcance del proyecto; `WF-UPDATE` (V1) para el estándar |
 
-Un proyecto nuevo no usa `AUDIT`/`NORMALIZE`; uno existente no necesita `INIT`. Los workflows no obligan a recorrer todos los pasos en cambios pequeños: rige la proporcionalidad de §2.
+Un proyecto nuevo usa `standard-project-init`; uno existente usa `standard-project-adopt`. Los workflows y skills no obligan a recorrer todos los pasos en cambios pequeños: rige la proporcionalidad de §2.
 
 ---
 
 ## 10. v0.1 y evolución
 
-- **v0.1:** ciclo de vida, rondas ligeras, registro canónico de estado, checklist de reentrada y DoD ligera; plantillas de [core/documentation-system.md](../core/documentation-system.md) y workflows materializados en el Incremento 5 (`workflows/INIT.md`, `AUDIT.md`, `NORMALIZE.md`, `VALIDATE.md`, `MAINTAIN.md`).
+- **v0.1:** ciclo de vida, rondas ligeras, registro canónico de estado, checklist de reentrada y DoD ligera; plantillas de [core/documentation-system.md](../core/documentation-system.md) y workflows materializados en el Incremento 5 (`workflows/INIT.md`, `AUDIT.md`, `NORMALIZE.md`, retirados en la Fase 7 por duplicar las skills, ADR-0013; `VALIDATE.md` y `MAINTAIN.md` vigentes).
 - **V1:** ajustes tras pilotos, plantilla ligera de SDD, guías de ramas/Conventional Commits, automatización de recordatorios o fechas de revisión si aporta.
 - **FUTURO:** métricas de flujo (DORA u otras) solo donde aporten valor y sin imponerlas a proyectos personales (`K-3`).
 
@@ -252,4 +252,4 @@ Sin identificadores nuevos ni reglas propias. Toda obligación citada procede de
 
 **Nota de actualización (2026-12-26):** el plan de validación empírica contiene un protocolo y siete casos representativos de escritorio; no sustituye la validación empírica real y no cambia umbrales.
 
-**Límites:** esta guía no sustituye el sistema de validación ni el checklist, no define perfiles tecnológicos y no convierte en obligación ninguna práctica sin regla con ID. Los workflows (`workflows/INIT.md`, `AUDIT.md`, `NORMALIZE.md`, `VALIDATE.md`, `MAINTAIN.md`) y `validation/checklist.md` quedaron materializados en el Incremento 5 (2026-12-26).
+**Límites:** esta guía no sustituye el sistema de validación ni el checklist, no define perfiles tecnológicos y no convierte en obligación ninguna práctica sin regla con ID. Los workflows (`workflows/INIT.md`, `AUDIT.md`, `NORMALIZE.md`, retirados en la Fase 7 por duplicar las skills, ADR-0013; `VALIDATE.md` y `MAINTAIN.md` vigentes) y `validation/checklist.md` quedaron materializados en el Incremento 5 (2026-12-26).

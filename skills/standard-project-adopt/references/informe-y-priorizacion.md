@@ -1,6 +1,6 @@
 # Informe y priorización de normalización
 
-Referencia de `standard-project-adopt`. Esta Skill propone; no ejecuta la normalización.
+Referencia de `standard-project-adopt`. Esta Skill propone; no ejecuta la normalización. No crea obligaciones ni identificadores.
 
 ## 1. Formato del informe
 
@@ -10,16 +10,19 @@ Referencia de `standard-project-adopt`. Esta Skill propone; no ejecuta la normal
 - **Fecha:** …
 - **Alcance:** …
 - **Versión del estándar:** standard-project vX.Y.Z
+- **Naturaleza y dominio orientativo:** …
+- **Contexto `Cliente`:** … / no aplica
 - **Resultado breve:** …
 - **Modo:** solo lectura; no se modificó el proyecto
 
 ## Inventario
 
-- Componentes desplegables: …
-- Estructura y documentación: …
-- Comandos observados: …
-- Dependencias y perfiles candidatos: …
-- Estado Git observable: …
+- Trabajo vivo y propósito: …
+- Componentes y estructura: …
+- Documentación, materiales y estado: …
+- Dependencias, servicios o personas externas: …
+- Dependencias técnicas y perfiles candidatos, solo si existen: …
+- Control de versiones, solo si existe: …
 
 ## Hechos, supuestos y pendientes
 
@@ -36,23 +39,30 @@ Referencia de `standard-project-adopt`. Esta Skill propone; no ejecuta la normal
 
 ## Evaluación
 
-| Requisito | Estado | Evidencia | Impacto |
+| Requisito | Estado | Evidencia o motivo | Impacto |
 |---|---|---|---|
-| CORE-01 | Cumple/No cumple/Exento/No aplica/Pendiente de evidencia | … | … |
 | … | … | … | … |
+
+Los estados son los de `validation/checklist.md`; no se redefine su vocabulario.
+
+## Hallazgos clasificados
+
+| Hallazgo | Clasificación | Evidencia | Riesgo o beneficio | Reversibilidad |
+|---|---|---|---|---|
+| … | Conservar/Actualizar/Añadir/Consolidar/Deprecar/Investigar/No tocar | … | … | … |
 
 ## Brechas priorizadas
 
 ### Prioridad 0. Seguridad y pérdida de datos
 - …
 
-### Prioridad 1. Retomabilidad e higiene CORE
+### Prioridad 1. Retomabilidad y entrada veraz
 - …
 
-### Prioridad 2. CORE técnico
+### Prioridad 2. Reglas aplicables al nivel efectivo
 - …
 
-### Prioridad 3. Nivel efectivo
+### Prioridad 3. Mejora proporcional
 - …
 
 ### Prioridad 4. Orden estructural opcional
@@ -85,87 +95,105 @@ Referencia de `standard-project-adopt`. Esta Skill propone; no ejecuta la normal
 
 ## Confirmación de solo lectura
 
-Comandos ejecutados: …
-No se modificaron archivos, ramas, historial ni servicios externos.
+Comprobaciones ejecutadas: …
+No se modificaron archivos, estado, historial ni servicios externos.
 ~~~
 
-## 2. Priorización
+## 2. Taxonomía de hallazgos
+
+Clasificar cada hallazgo antes de ordenar tandas:
+
+| Clasificación | Cuándo usarla |
+|---|---|
+| **Conservar** | Funciona, es útil y se mantiene tal cual. |
+| **Actualizar** | Existe y aporta valor, pero está desfasado o incompleto. |
+| **Añadir** | Falta algo cuya ausencia tiene un disparador real. |
+| **Consolidar** | Hay duplicación o contradicción que conviene unificar. |
+| **Deprecar** | Deja de tener valor o es sustituido; conservar trazabilidad si aplica. |
+| **Investigar** | Falta evidencia para decidir; se propone una comprobación acotada. |
+| **No tocar** | Fuera de alcance o deliberadamente intacto. |
+
+Por cada intervención que se proponga, registrar: problema que resuelve, disparador, beneficio esperado, riesgo de intervención, dependencias, reversibilidad y evidencia disponible. Distinguir lo útil de lo innecesario y de lo desconocido. No proponer cambios estéticos ni reorganizaciones sin disparador. No declarar obsoleto un elemento útil solo porque no sigue la estructura del estándar.
+
+## 3. Priorización
 
 ### Prioridad 0. Seguridad y pérdida de datos
 
-- Secretos expuestos: recomendar rotar primero; limpieza de historial después y con autorización separada.
-- Trabajo relevante fuera de Git.
-- Datos no regenerables sin backup o restauración probada.
-- Permisos de agentes o producción peligrosos.
+- Secretos expuestos: recomendar rotar o invalidar primero; limpieza o reescritura de historial después y con autorización separada.
+- Trabajo relevante sin respaldo o solo en una copia vulnerable.
+- Datos o materiales no regenerables sin respaldo o recuperación probada.
+- Permisos peligrosos de personas o agentes, o acceso indebido a producción.
+- Material de terceros sin permiso o con riesgo de confidencialidad.
 
 No ejecutar estas correcciones durante la auditoría.
 
-### Prioridad 1. Retomabilidad e higiene CORE
+### Prioridad 1. Retomabilidad y entrada veraz
 
-- README veraz y comandos reales.
-- Estado único con nivel, deuda y próximo paso.
-- `.gitignore` e higiene del árbol.
-- Licencia/decisión.
-- `AGENTS.md` si se usan agentes.
+- Entrada del proyecto veraz: qué es, dónde está el trabajo vivo, cómo se usa o comprueba.
+- Estado único con nivel, deuda y próximo paso en el soporte y nivel que corresponda.
+- Organización mínima que permita encontrar y retomar lo esencial, sin imponer estructura.
+- Decisión de uso, licencia o propiedad cuando aplique.
+- `AGENTS.md` o instrucciones equivalentes si se usan agentes.
+- Enlaces o referencias rotas que impidan retomar.
 
-Objetivo: que el propietario pueda volver meses después y saber cómo arrancar, probar y seguir.
+Objetivo: que el propietario pueda volver meses después y saber qué es, cómo se usa, cómo se comprueba y qué sigue. No sustituir contenido válido por una plantilla.
 
-### Prioridad 2. CORE técnico
+### Prioridad 2. Reglas aplicables al nivel efectivo
 
-- Configuración separada y `.env.example` si aplica.
-- Dependencias declaradas/fijadas.
-- Lint/formato ejecutable sin reformateo masivo.
-- Tests de lógica no trivial y regresiones.
-- Validación en límites de confianza y mínimo privilegio.
+- Reglas CORE cuyo disparador concurra y no estén satisfechas o evidenciadas.
+- Requisitos del nivel efectivo aplicables al componente y su parte correspondiente.
+- Reglas de perfiles adoptados, solo si la tecnología se usa.
+- Controles de seguridad, respaldo, validación o continuidad que exija el modelo.
 
-Si no hay tests, proponer primero una red mínima alrededor de lo que se tocará.
+Si una regla no aplica, registrarlo como `No aplica` con motivo; no inventar una brecha.
 
-### Prioridad 3. Nivel efectivo
+### Prioridad 3. Mejora proporcional
 
-- Puerta de calidad reproducible.
-- Integración/contratos.
-- Arquitectura y ADR proporcionales.
-- Seguridad, operación, logs, healthchecks y rollback.
-- Documentación mínima y continuidad.
+- Documentación o guías que reduzcan fricción real de uso o retomada.
+- Comprobaciones o puertas de calidad proporcionadas al nivel.
+- Arquitectura, decisiones o ADR solo cuando aporten y el nivel lo justifique.
+- Operación, avisos, continuidad o registro de problemas según riesgo.
+- Material de formación, guiones o ejercicios alineados con su uso real.
 
 ### Prioridad 4. Orden estructural opcional
 
-- Mover o renombrar solo si reduce fricción real.
-- Comprobar imports, rutas, despliegue, documentación y compatibilidad.
-- No mezclar reorganización grande con cambios funcionales.
+- Mover, renombrar o reorganizar solo si reduce fricción real.
+- Comprobar referencias, rutas, enlaces, automatizaciones y documentación afectadas.
+- No mezclar reorganización grande con cambios de contenido o funcionales.
+- Si el beneficio es solo estético, registrarlo como deuda opcional o descartarlo.
 
-## 3. Diseño de tandas
+## 4. Diseño de tandas
 
 Cada tanda debe poder aprobarse, rechazarse o posponerse por separado.
 
 Incluir siempre:
 
 - objetivo y riesgo que reduce;
-- archivos o patrones acotados;
+- elementos o patrones acotados;
 - cambios excluidos;
-- checkpoint previo;
-- comandos de validación y si escriben;
+- checkpoint previo según soporte;
+- comprobaciones de validación y si escriben;
 - criterio de éxito observable;
 - vuelta atrás;
 - deuda que quedará;
 - decisión necesaria del propietario.
 
-Evitar tandas como «normalizar todo», «actualizar dependencias y reorganizar» o «poner el proyecto bonito».
+Evitar tandas como «normalizar todo», «actualizar todo y reorganizar» o «dejarlo bonito».
 
-## 4. Deuda y exenciones
+## 5. Deuda y exenciones
 
 - La deuda se registra con impacto, responsable y próximo paso. No equivale a cumplimiento.
 - Una exención candidata no es una exención vigente hasta que el propietario la aprueba y se registra con los campos del modelo de madurez.
 - `No aplica` no es exención y exige que la condición realmente no concurra.
 - Si una exención se repite en varios proyectos, puede ser señal para revisar el estándar, no para multiplicar excepciones silenciosas.
 
-## 5. Cuándo recomendar no migrar
+## 6. Cuándo recomendar no migrar
 
 Recomendar archivar, congelar o solo registrar estado cuando:
 
 - el proyecto está muerto y no se prevé uso;
 - el coste de normalizar supera el valor de retomarlo;
-- depende de tecnología o datos que ya no existen;
+- depende de tecnología, personas o datos que ya no existen;
 - la parte valiosa puede extraerse a un proyecto nuevo con menos riesgo;
 - el propietario solo necesita saber qué era y por qué se abandonó.
 
