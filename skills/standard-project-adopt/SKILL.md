@@ -102,7 +102,7 @@ No pedir valores de secretos. Preguntar solo tipos, ubicación lógica y necesid
 
 Clasificar por componente desplegable según `core/maturity-model.md` en su fuente, sin copiar aquí la regla. Aplicar el contexto `Cliente` cuando exista y las reglas especiales vigentes.
 
-Adoptar solo perfiles de tecnologías realmente usadas, consultando `profiles/` en la copia localizada. Si no hay perfil para una tecnología usada, describirla sin inventar uno. Si el nivel propuesto difiere del declarado, explicar qué evidencia o respuesta provoca la diferencia. No cambiar el nivel declarado durante la auditoría; si una clasificación previa está caducada por cambio de uso, datos o exposición, proponer revisión.
+Usar una tecnología convierte su perfil en candidato, no en obligación: el perfil obliga solo si el propietario lo adopta y la adopción queda registrada con fecha en el registro de estado. En auditoría, evaluar los perfiles candidatos como «brechas si se adopta» y preguntar la adopción como decisión del propietario; nunca presumirla. Consultar `profiles/` en la copia localizada; si no hay perfil para una tecnología usada, describirla sin inventar uno. Si el nivel propuesto difiere del declarado, explicar qué evidencia o respuesta provoca la diferencia. No cambiar el nivel declarado durante la auditoría; si una clasificación previa está caducada por cambio de uso, datos o exposición, proponer revisión.
 
 ### 5. Evaluar con evidencia
 
@@ -114,6 +114,8 @@ Usar `validation/checklist.md` en proporción al nivel propuesto y solo en la pa
 - trazabilidad, deuda y exenciones.
 
 Registrar cada requisito con el vocabulario de estados de `validation/checklist.md` y evidencia o motivo. No convertir falta de evidencia en cumplimiento, incumplimiento ni `No aplica`. Un plan futuro o una deuda registrada no cambia el estado actual.
+
+Trazar cada comando, entrypoint o procedimiento principal declarado hasta su efecto observable y contrastarlo con lo documentado (ver `references/auditoria.md` §5 bis). Un efecto que difiere de lo prometido es un hallazgo funcional; un efecto no comprobable en solo lectura es `Pendiente de evidencia`, no cumplimiento.
 
 ### 6. Clasificar hallazgos, priorizar y proponer tandas
 

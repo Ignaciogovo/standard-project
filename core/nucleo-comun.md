@@ -1,6 +1,6 @@
 # Núcleo común — mapa de lectura
 
-**Estado:** mapa de lectura de una página de la candidata 0.2.0 en migración. **No crea obligaciones.**
+**Estado:** mapa de lectura de una página, vigente desde la 0.2.0. **No crea obligaciones.**
 **Alcance:** cualquier proyecto personal, sea cual sea su naturaleza. No impone estructura interna, carpetas ni formato único.
 **Relación:** el marco meta-normativo está en [core/constitucion.md](constitucion.md); las obligaciones viven en reglas con identificador, disparador y evidencia, no en este mapa.
 

@@ -58,8 +58,11 @@ Cómo usarla:
   - Mantenimiento previsto: <bajo|medio|alto> — <justificación breve si es medio/alto>
   - Superficie de IA: <bajo|medio|alto> — <justificación breve si es medio/alto>
 - **Nivel base y refuerzos:** <L1|L2|L3; refuerzos por área si existen>
+- **Nivel exigido por clasificación:** <L1|L2|L3 según las ocho dimensiones> [Recomendado]
+- **Nivel objetivo elegido:** <nivel que el propietario se propone cumplir, si difiere del exigido> [Recomendado]
+- **Estado de cumplimiento:** <cumple | no cumple, deuda listada | cumple con exenciones registradas; declarar un nivel exige evidencia por requisito> [Recomendado]
 - **Dominios orientativos y contexto Cliente (si existe):** <opcional; no añade obligaciones>
-- **Tecnologías activadas (perfiles adoptados):** <lista de perfiles opt-in o «ninguno»>
+- **Tecnologías activadas (perfiles adoptados):** <perfil y fecha de adopción registrada, o «ninguno»; usar una tecnología solo lo convierte en candidato>
 
 ### Estado actual [Obligatorio en L2/L3 — L2-09]
 

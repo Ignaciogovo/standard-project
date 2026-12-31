@@ -1,6 +1,6 @@
-# Checklist de validación manual (v0.1)
+# Checklist de validación manual
 
-**Estado:** checklist manual de apoyo de la v0.1, adaptado al sistema global en la Fase 7 (R01 T02, 2026-12-31); **no crea obligaciones ni reglas nuevas ni IDs nuevos**. Comprueba reglas existentes de [core/core-rules.md](../core/core-rules.md), [core/maturity-model.md](../core/maturity-model.md), [core/documentation-system.md](../core/documentation-system.md), los perfiles adoptados en [profiles/](../profiles/) y, como orientación sin obligación, las fichas de [dominios/](../dominios/README.md).
+**Estado:** checklist manual de apoyo vigente (0.2.0), adaptado al sistema global en la Fase 7 (R01 T02, 2026-12-31); **no crea obligaciones ni reglas nuevas ni IDs nuevos**. Comprueba reglas existentes de [core/core-rules.md](../core/core-rules.md), [core/maturity-model.md](../core/maturity-model.md), [core/documentation-system.md](../core/documentation-system.md), los perfiles adoptados en [profiles/](../profiles/) y, como orientación sin obligación, las fichas de [dominios/](../dominios/README.md).
 **Materializado en:** MVP-11 (2026-12-26).
 **Procedencia:** ver [decisions/provenance.md](../decisions/provenance.md); decisiones B-1, B-3 y DR-08 (método manual; aprobación formal pendiente); alcance de la adaptación en [decisions/0013-checklist-plantillas-ejemplos-y-workflows.md](../decisions/0013-checklist-plantillas-ejemplos-y-workflows.md).
 **Uso:** lo ejecuta una persona (o un agente en modo solo lectura que prepare evidencia) en `WF-VALIDATE`, o como instrumento de evidencia de las skills `standard-project-init` y `standard-project-adopt` en su parte aplicable. No hay scripts ni validadores automáticos; los comandos que se citan son los que el propio proyecto debe tener documentados (`CORE-02`, `CORE-05`, `CORE-06`), y solo si existen. Cada fila se evalúa cuando su disparador concurre; no se muestran comprobaciones de software en proyectos que no lo sean salvo dependencia real.
@@ -46,7 +46,7 @@ Reglas de reporte:
 |---|---|
 | Proyecto / componente(s) | |
 | Fecha de validación | |
-| Versión del estándar aplicada | `standard-project v0.1.0` (o versión declarada) |
+| Versión del estándar aplicada | `standard-project v0.2.1` (o versión declarada) |
 | Nivel base y refuerzos | |
 | Dominios orientativos | <software, web, documentación y formación, hardware y dispositivos, infraestructura y automatización; o «ninguno»> |
 | Contexto Cliente | <sí/no; no añade comprobaciones propias, solo modula dimensiones y evidencia orientativa> |

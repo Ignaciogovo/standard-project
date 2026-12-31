@@ -102,7 +102,16 @@ La duda se resuelve omitiendo la prueba y marcando `Pendiente de evidencia`.
 
 Clasificar cada componente con el modelo de `core/maturity-model.md` vigente, incluido el contexto `Cliente` si existe. No clasificar por tamaño, antigüedad ni tecnología.
 
-Perfiles solo si la tecnología se usa realmente y se consulta `profiles/` en la copia localizada. Si una tecnología aparece en documentación pero no en el trabajo real, marcar sospecha y preguntar. No adoptar un perfil por una mención histórica ni por el dominio.
+Usar una tecnología convierte su perfil en candidato; obliga solo tras adopción del propietario registrada con fecha. Sin adopción registrada, evaluar como «brechas si se adopta» y preguntar la decisión. Si una tecnología aparece en documentación pero no en el trabajo real, marcar sospecha y preguntar. No adoptar un perfil por una mención histórica ni por el dominio.
+
+## 5 bis. Trazado de entrypoints hasta su efecto
+
+Por cada comando, entrypoint o procedimiento principal declarado, seguir la cadena hasta su efecto observable y contrastarla con lo que la documentación promete: qué se ejecuta realmente, con qué entrada, qué produce y qué código o señal devuelve. Inventariar el comando no basta.
+
+- Si el efecto coincide con lo documentado, registrar la evidencia del trazado.
+- Si el efecto difiere —por ejemplo, un entrypoint que ejecuta una autocomprobación en vez del trabajo principal—, es un hallazgo funcional, no una brecha de normalización, y se clasifica con su riesgo real.
+- Si el efecto no puede comprobarse en solo lectura, registrar `Pendiente de evidencia`; nunca darlo por cumplido.
+- Aplica también sin software: el procedimiento principal de un curso, una carpeta compartida o un dispositivo debe producir el entregable que promete.
 
 ## 6. Evaluación
 

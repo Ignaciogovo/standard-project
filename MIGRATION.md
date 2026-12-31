@@ -1,6 +1,8 @@
 # Nota de migración — de 0.1.0 a la versión 0.2.0
 
-**Estado:** documento informativo de migración de la versión local 0.2.0 (cierre documental de la Fase 9, [ADR-0015](decisions/0015-cierre-documental-y-candidata-0.2.0.md)). `VERSION` es `0.2.0`; no hay tag ni publicación. **No crea obligaciones nuevas ni sustituye a `CHANGELOG.md`, `README.md` ni a las fuentes normativas.**
+**Estado:** documento informativo de migración a la versión 0.2.0, publicada y etiquetada como `v0.2.0` el 2026-12-31 (cierre documental de la Fase 9, [ADR-0015](decisions/0015-cierre-documental-y-candidata-0.2.0.md)). `VERSION` es `0.2.0`.
+
+**Nota 0.2.1:** corrección documental y de procedimiento nacida de la primera aplicación real; corrige el estado de publicación, aclara la adopción de perfiles y refuerza la plantilla de informe de auditoría. No cambia reglas ni umbrales y no exige reclasificar ningún proyecto (ver ADR-0016). **No crea obligaciones nuevas ni sustituye a `CHANGELOG.md`, `README.md` ni a las fuentes normativas.**
 
 ## 1. Qué era el estándar 0.1.0
 

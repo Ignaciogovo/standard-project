@@ -1,6 +1,6 @@
 # Constitución del sistema
 
-**Estado:** documento meta-normativo de la candidata 0.2.0 en migración; no modifica por sí solo las obligaciones vigentes de la v0.1.0.
+**Estado:** documento meta-normativo vigente desde la 0.2.0; no modifica por sí solo las obligaciones de las reglas con identificador.
 **Alcance:** rige el diseño de reglas, zonas y decisiones de `standard-project`. No es una regla de proyecto ni crea obligaciones de checklist para proyectos consumidores.
 **Relación:** la arquitectura de zonas y la correspondencia con las capas heredadas están en [core/README.md](README.md); el mapa de lectura está en [core/nucleo-comun.md](nucleo-comun.md).
 
