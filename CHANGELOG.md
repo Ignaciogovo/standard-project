@@ -4,7 +4,18 @@ Todos los cambios relevantes del estándar `standard-project` se documentan aqu�
 
 ## [Unreleased]
 
-**Cambios posteriores a 0.1.0 (pendientes de publicación).** `VERSION` es `0.2.0`. Incluye la versión 0.2.0 (migración documental cerrada en la Fase 9, local sin publicar) y los cambios de Skills fusionados en `master`.
+## [0.2.1] — 2026-12-31
+
+### Corrección documental y de procedimiento
+
+- **Corregido:** estado de publicación veraz en `README.md`, `MIGRATION.md` y esta cabecera: la 0.2.0 está publicada y etiquetada como `v0.2.0` desde el 2026-12-31. Las entradas históricas de fase se conservan tal como se escribieron.
+- **Aclarado:** adopción de perfiles opt-in: usar una tecnología convierte el perfil en candidato; obliga solo tras adopción del propietario registrada con fecha. En auditoría se evalúa como «brechas si se adopta».
+- **Modificado:** plantilla de informe de auditoría con línea base reproducible, ocho dimensiones por componente y evidencia por requisito; trazado de entrypoints hasta su efecto observable; nivel exigido, objetivo y declarado como campos separados; cabeceras de estado y ejemplo del checklist coherentes con la versión vigente.
+- **Sin cambios:** texto, identificador, alcance y evidencia de reglas `CORE-*`, `L2-*`, `L3-*` y de perfil; umbrales D1–D8 y composición de nivel; estados experimentales. `VERSION` pasa a `0.2.1` en el lanzamiento autorizado por el propietario (ADR-0016).
+
+## [0.2.0] — 2026-12-31
+
+**Versión publicada y etiquetada como `v0.2.0`.** Incluye la migración documental cerrada en la Fase 9 y los cambios de Skills fusionados en `master`.
 
 ### Fase 1 — Constitución y núcleo común (2026-12-30, versión 0.2.0 en migración)
 

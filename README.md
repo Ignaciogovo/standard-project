@@ -1,8 +1,8 @@
 # standard-project
 
-Sistema común en evolución para organizar, desarrollar, documentar, operar y colaborar con agentes en proyectos personales de distinta naturaleza. La **migración documental de la versión 0.2.0 está cerrada** (ADR-0015) y queda preparada como versión local sin publicar: el objeto del sistema ya es global, pero el CORE vigente conserva redacción y controles orientados a software y la especialización se mantiene mediante capas, dominios experimentales y perfiles **opt-in**. Incluye modelo de exigencia por riesgo (L1/L2/L3), plantillas copiables, workflows operativos, checklist manual de validación e integración portable con agentes de IA.
+Sistema común en evolución para organizar, desarrollar, documentar, operar y colaborar con agentes en proyectos personales de distinta naturaleza. La **versión 0.2.0 está publicada y etiquetada** (`v0.2.0`, 2026-12-31; migración documental cerrada en ADR-0015): el objeto del sistema ya es global, pero el CORE vigente conserva redacción y controles orientados a software y la especialización se mantiene mediante capas, dominios experimentales y perfiles **opt-in**. Incluye modelo de exigencia por riesgo (L1/L2/L3), plantillas copiables, workflows operativos, checklist manual de validación e integración portable con agentes de IA.
 
-**Versión:** `0.2.0` (fuente única: [`VERSION`](VERSION); la versión 0.2.0 queda local sin publicar). Historial: [`CHANGELOG.md`](CHANGELOG.md). En `master` existen commits y la fusión `cd83351`; no existe tag ni release y no hay autorización para etiquetar ni publicar.
+**Versión:** `0.2.1` (fuente única: [`VERSION`](VERSION)), corrección documental y de procedimiento sobre la 0.2.0 publicada y etiquetada como `v0.2.0` el 2026-12-31. Historial: [`CHANGELOG.md`](CHANGELOG.md).
 
 > Este README es la puerta de entrada y documentación de soporte. **No crea obligaciones**: las obligaciones viven en [`core/`](core/README.md) y en los perfiles adoptados. El marco meta-normativo está en [`core/constitucion.md`](core/constitucion.md) y el mapa de lectura en [`core/nucleo-comun.md`](core/nucleo-comun.md).
 
@@ -12,22 +12,22 @@ Sistema común en evolución para organizar, desarrollar, documentar, operar y c
 
 - **Normativo ligero:** obligaciones verificables, recomendaciones y guías separadas; autodeclaración con evidencia y exenciones explícitas; sin certificación externa.
 - **Proporcional al riesgo:** el nivel se asigna por componente desplegable con ocho dimensiones universales aplicables a cualquier dominio y al contexto Cliente; L1 es el nivel por defecto y no depende del tamaño ni de las líneas de código.
-- **Tecnológicamente agnóstico:** el CORE no impone herramientas ni ecosistemas. Los perfiles (`PY`, `DCK`, `PG`, `SQL`) solo aplican si el proyecto declara adoptarlos y usa la tecnología.
+- **Tecnológicamente agnóstico:** el CORE no impone herramientas ni ecosistemas. Los perfiles (`PY`, `DCK`, `PG`, `SQL`) son candidatos cuando el proyecto usa la tecnología y solo obligan cuando el propietario los adopta y la adopción queda registrada con fecha en el registro de estado.
 - **Sin obligaciones accidentales:** guías, plantillas, workflows, checklist, Skills y adaptadores no crean requisitos nuevos.
 - **Portable y reutilizable:** Markdown y formato abierto; OpenCode es el primer consumidor, no una dependencia del estándar.
 - **Opcional en IA:** el contrato portable `AGENTS.md` aplica si se usan agentes; las Skills son opcionales en todos los niveles.
 
 ## 2. Cómo adoptar el estándar
 
-1. **Declara la versión** del estándar que aplicas en el registro de estado de tu proyecto: sección «Nivel y estado» del README en L1 o `docs/state.md` en L2/L3. Declara `0.2.0` (fuente `VERSION`); la versión 0.2.0 queda local sin publicar; ver [`MIGRATION.md`](MIGRATION.md).
+1. **Declara la versión** del estándar que aplicas en el registro de estado de tu proyecto: sección «Nivel y estado» del README en L1 o `docs/state.md` en L2/L3. Declara `0.2.1` (fuente `VERSION`); la 0.2.0 quedó publicada y etiquetada como `v0.2.0`; ver [`MIGRATION.md`](MIGRATION.md).
 2. **Clasifica** tu componente desplegable con las ocho dimensiones y la regla de [`core/maturity-model.md`](core/maturity-model.md).
-3. **Adopta solo los perfiles** que correspondan a tecnologías que ya usas (Python, Docker, PostgreSQL con extensiones compatibles MariaDB/MySQL, SQL Server/T-SQL).
+3. **Adopta solo los perfiles** que correspondan a tecnologías que ya usas (Python, Docker, PostgreSQL con extensiones compatibles MariaDB/MySQL, SQL Server/T-SQL) y registra la adopción con fecha en el registro de estado: usar una tecnología convierte su perfil en candidato, no en obligación; sin adopción registrada, el perfil no obliga.
 4. **Copia las plantillas** que necesites de [`templates/`](templates/) y adáptalas a tu proyecto; no copies el CORE ni las reglas de perfil.
 5. **Consulta las reglas en su fuente** (`core/` y `profiles/`) y no las dupliques dentro del proyecto.
 6. **Usa el checklist manual** [`validation/checklist.md`](validation/checklist.md) en `WF-VALIDATE` o desde las skills [`standard-project-init`](skills/standard-project-init/SKILL.md) y [`standard-project-adopt`](skills/standard-project-adopt/SKILL.md) para autodeclarar tu nivel con evidencia.
 7. Para actualizar a una versión posterior, revisa [`CHANGELOG.md`](CHANGELOG.md) y aplica los cambios como un cambio normal del proyecto.
 
-No hay instalador, CLI, sincronización automática ni dependencias externas en v0.1. La actualización es manual y guiada por el CHANGELOG.
+No hay instalador, CLI, sincronización automática ni dependencias externas en la versión vigente. La actualización es manual y guiada por el CHANGELOG.
 
 ## 3. Mapa del estándar
 
@@ -124,7 +124,7 @@ Modelo v0.1: **referencia de versión + copia inicial de plantillas** (decisión
 
 - La validación de construcción es documental y manual; no hay scripts ni CI del estándar en v0.1.
 - La validación de proyectos consumidores se realiza con [`validation/checklist.md`](validation/checklist.md) y `WF-VALIDATE`; no es certificación externa.
-- Estado documental de la versión `0.2.0` (actualizado 2026-12-31): **documentación validada; existen commits y fusión en `master` (`cd83351`); `VERSION` es `0.2.0`**. La versión **no está publicada ni etiquetada**; no existe tag `v0.2.0`. Crear tag o publicar requiere autorización expresa, y la publicación requiere además revisar las limitaciones de terceros (ver §6 y [`ADR-0006`](decisions/0006-licencias-por-material.md)). Las licencias O-02/DR-14 quedaron resueltas el 2026-12-27. La migración documental de la versión 0.2.0 está cerrada (ADR-0015); queda preparada como versión local sin publicar y `VERSION` es `0.2.0`. Las aclaraciones de umbral D1/D3 (ADR-0015) y D6 (ADR-0011) son cambios de semántica de clasificación pendientes de validación empírica (O-08). Observaciones del proyecto abiertas (ver `decisions/README.md` y §7): O-07 (trazabilidad de CORE-01), O-08 (validación empírica del modelo pendiente de pilotos), O-11 (confirmación de estructura documental), O-17 (pilotos de Skills en OpenCode y segunda herramienta).
+- Estado de la versión `0.2.0` (actualizado 2026-12-31): **publicada y etiquetada como `v0.2.0`**; `VERSION` es `0.2.0` y la migración documental está cerrada (ADR-0015). Las aclaraciones de umbral D1/D3 (ADR-0015) y D6 (ADR-0011) son cambios de semántica de clasificación pendientes de validación empírica (O-08). Observaciones del proyecto abiertas (ver `decisions/README.md` y §7): O-07 (trazabilidad de CORE-01), O-08 (validación empírica del modelo pendiente de pilotos), O-11 (confirmación de estructura documental), O-17 (pilotos de Skills en OpenCode y segunda herramienta).
 
 ## 6. Licencia
 
@@ -138,11 +138,11 @@ Decisión del propietario del 2026-12-27, registrada en [`ADR-0006`](decisions/0
 - **Código ejecutable futuro:** el código que se incorpore en el futuro (scripts, validadores, adaptadores) se reserva para **MIT**, que se añadirá cuando exista. La v0.1 no contiene código ejecutable ni licencia MIT vigente.
 - **Sin licencias ni avisos por carpeta** fuera de las excepciones indicadas; las aportaciones originales se rigen por el alcance general del `LICENSE` raíz y los terceros quedan excluidos.
 - **Versión etiquetada y copias anteriores:** la nueva licencia rige la versión que se etiquete en el futuro. Sustituir el `LICENSE` MIT anterior no revoca permisos MIT ya concedidos sobre copias obtenidas con anterioridad.
-- La publicación no está autorizada en esta intervención; crear el tag `v0.2.0` y publicar requieren autorización expresa. Existen commits y fusión en `master` (`cd83351`), sin tag ni release.
+- La versión 0.2.0 se publicó y etiquetó como `v0.2.0` el 2026-12-31 con autorización expresa del propietario; futuras versiones requieren la misma autorización para etiquetar y publicar.
 
 ## 7. Restricciones y límites conocidos de esta versión
 
-- **No publicada ni etiquetada:** existen commits y fusión en `master` (`cd83351`); no existe tag ni release y `VERSION` es `0.2.0`. La migración documental de la versión 0.2.0 está cerrada (ADR-0015), sin publicar; los umbrales D1/D3/D6 están pendientes de validación empírica (O-08). Crear tag o publicar requiere autorización expresa del propietario. La publicación requiere además revisar los permisos y limitaciones de material de terceros descritos en `ADR-0006`; la exclusión de terceros de CC BY/CC0 no autoriza su redistribución.
+- **Umbrales pendientes de validación empírica:** la 0.2.0 está publicada y etiquetada (`v0.2.0`, 2026-12-31), pero los umbrales D1/D3/D6 siguen pendientes de validación empírica (O-08). La exclusión de terceros de CC BY/CC0 no autoriza su redistribución; ver permisos y limitaciones en `ADR-0006`.
 - **Perfiles sin evidencia directa completa:** PostgreSQL y SQL Server/T-SQL no tienen evidencia directa en proyectos reales; se validarán en pilotos junto con los umbrales C-1/C-2 (O-08).
 - **Portabilidad de Skills:** probada solo parcialmente; O-17 sigue abierta para el descubrimiento/carga en OpenCode CLI/TUI y la prueba con segunda herramienta (DR-13 pendiente de elección del propietario).
 - **Contrato multiagente y adaptadores:** el contrato común es orientativo y no promete obediencia; OpenCode es el único adaptador documentado y está en estado **Experimental** (descubrimiento de skills en vivo sin confirmar); OpenClaw, Hermes, agente en Raspberry, Alfred y futuros agentes son solo nombres candidatos, sin ficha ni estado.

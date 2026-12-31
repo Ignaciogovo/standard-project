@@ -9,7 +9,11 @@ Referencia de `standard-project-adopt`. Esta Skill propone; no ejecuta la normal
 
 - **Fecha:** …
 - **Alcance:** …
-- **Versión del estándar:** standard-project vX.Y.Z
+- **Versión del estándar:** standard-project vX.Y.Z (commit o etiqueta de la copia localizada)
+- **Línea base del proyecto:** commit/hash auditado, o descripción verificable del soporte sin Git
+- **Nivel exigido por clasificación:** …
+- **Nivel objetivo elegido por el propietario:** …
+- **Estado de cumplimiento:** cumple / no cumple, deuda listada / cumple con exenciones registradas
 - **Naturaleza y dominio orientativo:** …
 - **Contexto `Cliente`:** … / no aplica
 - **Resultado breve:** …
@@ -33,17 +37,19 @@ Referencia de `standard-project-adopt`. Esta Skill propone; no ejecuta la normal
 
 ## Clasificación por componente
 
-| Componente | Dimensiones relevantes | Nivel propuesto | Justificación |
-|---|---|---|---|
-| … | … | L1/L2/L3 | … |
+| Componente | D1 | D2 | D3 | D4 | D5 | D6 | D7 | D8 | Nivel exigido | Justificación de medias/altas |
+|---|---|---|---|---|---|---|---|---|---|---|
+| … | bajo/medio/alto | … | … | … | … | … | … | … | L1/L2/L3 | … |
+
+Registrar las ocho dimensiones por componente, incluidas las bajas. Separar el estado actual del futuro previsto: un despliegue planeado se anota como disparador futuro, no se mezcla en la clasificación de hoy.
 
 ## Evaluación
 
-| Requisito | Estado | Evidencia o motivo | Impacto |
+| Requisito | Estado | Evidencia o motivo | Brecha resultante |
 |---|---|---|---|
-| … | … | … | … |
+| CORE-01 | … | … | … |
 
-Los estados son los de `validation/checklist.md`; no se redefine su vocabulario.
+Una fila por requisito aplicable, sin agrupar reglas en tablas resumen. Los estados son los de `validation/checklist.md`; no se redefine su vocabulario. «Cumple» exige evidencia citada; sin evidencia, el estado es `Pendiente de evidencia`. Las reglas de perfiles candidatos sin adopción registrada se evalúan en tabla separada como «brechas si se adopta».
 
 ## Hallazgos clasificados
 
@@ -86,6 +92,8 @@ Los estados son los de `validation/checklist.md`; no se redefine su vocabulario.
 - Deuda restante: …
 
 ## Decisiones para el propietario
+
+Registrar cada decisión con la respuesta dada o «sin responder»: adopción de perfiles candidatos, nivel objetivo, exposición real de lo desplegado, datos personales, qué no se toca y horizonte de mantenimiento.
 
 - …
 

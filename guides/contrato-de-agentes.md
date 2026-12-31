@@ -1,6 +1,6 @@
 # Contrato común de agentes
 
-**Estado:** guía orientativa de la candidata 0.2.0 en migración. **No crea obligaciones ni identificadores nuevos**; aplica por remisión las reglas vigentes, en especial `CORE-09` y `CORE-10` de [core/core-rules.md](../core/core-rules.md). No promete obediencia ni compatibilidad automática.
+**Estado:** guía orientativa vigente desde la 0.2.0. **No crea obligaciones ni identificadores nuevos**; aplica por remisión las reglas vigentes, en especial `CORE-09` y `CORE-10` de [core/core-rules.md](../core/core-rules.md). No promete obediencia ni compatibilidad automática.
 **Alcance:** cualquier agente que intervenga en un proyecto que aplique el estándar, con cualquier herramienta. El proyecto es el centro y el agente es un consumidor del sistema; cambiar de agente no reorganiza el proyecto ni impone herramienta, proveedor o mecanismo de coordinación.
 **Relación:** contrato portable del proyecto [templates/AGENTS.md](../templates/AGENTS.md); mapa de lectura [core/nucleo-comun.md](../core/nucleo-comun.md); modelo de riesgo [core/maturity-model.md](../core/maturity-model.md); adaptador de OpenCode [guides/opencode.md](opencode.md); skills [guides/skills.md](skills.md).
 

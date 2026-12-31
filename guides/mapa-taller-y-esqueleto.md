@@ -1,6 +1,6 @@
 # Mapa del taller y esqueleto común de proyecto
 
-**Estado:** guía orientativa de la candidata 0.2.0 en migración. **No crea obligaciones, no modifica reglas ni introduce identificadores nuevos.**
+**Estado:** guía orientativa vigente desde la 0.2.0. **No crea obligaciones, no modifica reglas ni introduce identificadores nuevos.**
 **Alcance:** proyectos personales de cualquier naturaleza y el conjunto del taller que los agrupa.
 **Relación:** las responsabilidades esenciales están en [el Núcleo Común](../core/nucleo-comun.md); la taxonomía documental, los mínimos por nivel y las fuentes únicas en [el sistema documental](../core/documentation-system.md); los niveles y disparadores en [el modelo de madurez](../core/maturity-model.md); las reglas vigentes en [CORE](../core/core-rules.md). Esta guía enlaza esos documentos y no los repite.
 

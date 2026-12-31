@@ -1,6 +1,6 @@
 # Dominios — taxonomía experimental
 
-**Estado:** documento orientativo de la candidata 0.2.0 en migración. **No crea obligaciones ni identificadores nuevos.**
+**Estado:** documento orientativo vigente desde la 0.2.0; dominios experimentales. **No crea obligaciones ni identificadores nuevos.**
 **Alcance:** clasificación de proyectos personales por naturaleza del trabajo.
 **Relación:** el mapa de lectura universal está en [el Núcleo Común](../core/nucleo-comun.md); las obligaciones vigentes en [CORE](../core/core-rules.md), [el modelo de madurez](../core/maturity-model.md) y, solo si se adoptan, los [perfiles tecnológicos](../profiles/). Este documento no los sustituye ni los copia.
 
