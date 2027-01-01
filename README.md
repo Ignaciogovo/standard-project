@@ -124,7 +124,7 @@ Modelo v0.1: **referencia de versión + copia inicial de plantillas** (decisión
 
 - La validación de construcción es documental y manual; no hay scripts ni CI del estándar en v0.1.
 - La validación de proyectos consumidores se realiza con [`validation/checklist.md`](validation/checklist.md) y `WF-VALIDATE`; no es certificación externa.
-- Estado de la versión `0.2.0` (actualizado 2026-12-31): **publicada y etiquetada como `v0.2.0`**; `VERSION` es `0.2.0` y la migración documental está cerrada (ADR-0015). Las aclaraciones de umbral D1/D3 (ADR-0015) y D6 (ADR-0011) son cambios de semántica de clasificación pendientes de validación empírica (O-08). Observaciones del proyecto abiertas (ver `decisions/README.md` y §7): O-07 (trazabilidad de CORE-01), O-08 (validación empírica del modelo pendiente de pilotos), O-11 (confirmación de estructura documental), O-17 (pilotos de Skills en OpenCode y segunda herramienta).
+- Estado de la versión `0.2.0` (actualizado 2026-12-31): **publicada y etiquetada como `v0.2.0`**; `VERSION` es `0.2.1` (corrección documental y de procedimiento posterior, ADR-0016) y la migración documental está cerrada (ADR-0015). Las aclaraciones de umbral D1/D3 (ADR-0015) y D6 (ADR-0011) son cambios de semántica de clasificación pendientes de validación empírica (O-08). Observaciones del proyecto abiertas (ver `decisions/README.md` y §7): O-07 (trazabilidad de CORE-01), O-08 (validación empírica del modelo pendiente de pilotos), O-11 (confirmación de estructura documental), O-17 (pilotos de Skills en OpenCode y segunda herramienta).
 
 ## 6. Licencia
 
