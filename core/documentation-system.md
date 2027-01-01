@@ -1,6 +1,6 @@
 # Sistema documental
 
-**Estado:** documento vigente (0.2.0) que materializa el sistema documental; no crea obligaciones nuevas ni reglas propias.
+**Estado:** documento vigente (0.2.1) que materializa el sistema documental; no crea obligaciones nuevas ni reglas propias.
 **Alcance:** proyectos y componentes que adoptan el estándar, en L1, L2 y L3.
 **Relación:** el vocabulario, las capas y la precedencia se rigen por [core/README.md](README.md); las obligaciones universales están en [core/core-rules.md](core-rules.md); los requisitos por nivel, refuerzos y exenciones están en [core/maturity-model.md](maturity-model.md). Las obligaciones citadas por ID viven en esos documentos; este documento organiza y concreta su aplicación documental sin añadir requisitos ni identificadores nuevos.
 **Procedencia:** ver [decisions/provenance.md](../decisions/provenance.md).

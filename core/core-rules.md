@@ -1,6 +1,6 @@
 # CORE — Reglas universales
 
-**Estado:** documento normativo vigente (0.2.0); materializa las diez reglas universales del estándar.
+**Estado:** documento normativo vigente (0.2.1); materializa las diez reglas universales del estándar.
 **Alcance:** todo proyecto que adopta el estándar, en cualquier nivel.
 **Vocabulario y capas:** se rigen por [core/README.md](README.md). Este documento no añade reglas fuera de `CORE-01`…`CORE-10` ni dependencias de perfiles o tecnologías concretas.
 **Procedencia:** ver [decisions/provenance.md](../decisions/provenance.md). Las fuentes de diseño históricas no forman parte de la distribución.
