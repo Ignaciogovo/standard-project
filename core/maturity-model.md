@@ -1,6 +1,6 @@
 # Modelo de madurez L1/L2/L3
 
-**Estado:** documento normativo vigente (0.2.0); materializa el modelo de madurez por riesgo.
+**Estado:** documento normativo vigente (0.2.1); materializa el modelo de madurez por riesgo.
 **Alcance:** todo proyecto que adopta el estándar; el nivel se asigna por componente desplegable, con refuerzos por área.
 **Relación:** el vocabulario, las capas y la precedencia se rigen por [core/README.md](README.md); las obligaciones universales están en [core/core-rules.md](core-rules.md). Este documento define la clasificación, los requisitos adicionales por nivel y las exenciones; no duplica el CORE ni define reglas propias de perfiles tecnológicos.
 **Procedencia:** ver [decisions/provenance.md](../decisions/provenance.md). Las fuentes de diseño históricas no forman parte de la distribución.

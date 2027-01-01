@@ -1,6 +1,6 @@
 # Nota de migración — de 0.1.0 a la versión 0.2.0
 
-**Estado:** documento informativo de migración a la versión 0.2.0, publicada y etiquetada como `v0.2.0` el 2026-12-31 (cierre documental de la Fase 9, [ADR-0015](decisions/0015-cierre-documental-y-candidata-0.2.0.md)). `VERSION` es `0.2.0`.
+**Estado:** documento informativo de migración a la versión 0.2.0, publicada y etiquetada como `v0.2.0` el 2026-12-31 (cierre documental de la Fase 9, [ADR-0015](decisions/0015-cierre-documental-y-candidata-0.2.0.md)). `VERSION` es `0.2.1` (corrección posterior, ADR-0016).
 
 **Nota 0.2.1:** corrección documental y de procedimiento nacida de la primera aplicación real; corrige el estado de publicación, aclara la adopción de perfiles y refuerza la plantilla de informe de auditoría. No cambia reglas ni umbrales y no exige reclasificar ningún proyecto (ver ADR-0016). **No crea obligaciones nuevas ni sustituye a `CHANGELOG.md`, `README.md` ni a las fuentes normativas.**
 
@@ -44,7 +44,7 @@ Los cinco dominios, el adaptador OpenCode, las skills en vivo (O-17), las catego
 ## 7. Qué debe revisar quien tiene un proyecto 0.1.0
 
 1. **Reclasificar** su componente desplegable con las dimensiones y umbrales vigentes (D1, D3 y D6 con semántica corregida; contexto `Cliente` si existe) y registrar la justificación por dimensión media/alta.
-2. **Redeclarar** la versión aplicada en su registro único; `0.2.0` (fuente `VERSION`).
+2. **Redeclarar** la versión aplicada en su registro único; `0.2.1` (fuente `VERSION`).
 3. **Repasar el checklist** por disparadores: sin código no aplican `CORE-05`, `CORE-06` ni `L2-01`; sin Git no se exige `CORE-08` en su parte de control de versiones; sin dependencias no aplica `CORE-04`.
 4. **Recopiar plantillas actualizadas** sin sobrescribir personalizaciones y sin duplicar reglas.
 5. **Revisar el reemplazo de los workflows retirados** (`INIT`, `AUDIT`, `NORMALIZE`) por las skills `standard-project-init` y `standard-project-adopt`, y adoptar `VALIDATE`/`MAINTAIN` adaptados.

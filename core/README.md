@@ -1,6 +1,6 @@
 # `core/` — Vocabulario, capas y regla de dependencia
 
-**Estado:** documento normativo vigente (0.2.0) para vocabulario y capas heredadas; incorpora el mapa de zonas del sistema global y no añade reglas de conducta.
+**Estado:** documento normativo vigente (0.2.1) para vocabulario y capas heredadas; incorpora el mapa de zonas del sistema global y no añade reglas de conducta.
 **Alcance:** todo el estándar y los proyectos que lo adoptan.
 **Contenido:** fija el lenguaje común, las reglas de capa, dependencia y precedencia, y el mapa de zonas. Las obligaciones universales están en `core/core-rules.md` (`CORE-01`…`CORE-10`) y los requisitos por nivel y exenciones en `core/maturity-model.md`; este documento no los copia ni los amplía. Marco meta-normativo: [core/constitucion.md](constitucion.md). Mapa de lectura: [core/nucleo-comun.md](nucleo-comun.md).
 

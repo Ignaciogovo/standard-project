@@ -1,6 +1,6 @@
 # Perfil SQL Server / T-SQL (`SQL`) — perfil secundario
 
-**Estado:** perfil normativo **opt-in** vigente (0.2.0). Usar SQL Server/T-SQL lo convierte en candidato; obliga solo si el propietario lo adopta y la adopción queda registrada con fecha en el registro de estado. Es un perfil **secundario**, no preferente para proyectos personales nuevos. No duplica las obligaciones relacionales de `PG-01`…`PG-08`.
+**Estado:** perfil normativo **opt-in** vigente (0.2.1). Usar SQL Server/T-SQL lo convierte en candidato; obliga solo si el propietario lo adopta y la adopción queda registrada con fecha en el registro de estado. Es un perfil **secundario**, no preferente para proyectos personales nuevos. No duplica las obligaciones relacionales de `PG-01`…`PG-08`.
 **Materializado en:** MVP-09 (2026-12-26).
 **Procedencia:** ver [decisions/provenance.md](../decisions/provenance.md); decisiones DR-07 y R-03; CORE y modelo de madurez en [core/core-rules.md](../core/core-rules.md) y [core/maturity-model.md](../core/maturity-model.md).
 
