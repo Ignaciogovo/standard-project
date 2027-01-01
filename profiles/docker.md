@@ -1,6 +1,6 @@
 # Perfil Docker (`DCK`)
 
-**Estado:** perfil normativo **opt-in** vigente (0.2.0). Usar contenedores/OCI lo convierte en candidato; obliga solo si el propietario lo adopta y la adopción queda registrada con fecha en el registro de estado. **Docker no es obligatorio en ningún nivel.**
+**Estado:** perfil normativo **opt-in** vigente (0.2.1). Usar contenedores/OCI lo convierte en candidato; obliga solo si el propietario lo adopta y la adopción queda registrada con fecha en el registro de estado. **Docker no es obligatorio en ningún nivel.**
 **Materializado en:** MVP-09 (2026-12-26); reglas `DCK-08`…`DCK-12` materializadas por las decisiones del propietario 1A–5A (2026-12-27).
 **Procedencia:** ver [decisions/provenance.md](../decisions/provenance.md); decisiones J-1, J-2, J-3, DR-07 y 1A–5A; CORE y modelo de madurez en [core/core-rules.md](../core/core-rules.md) y [core/maturity-model.md](../core/maturity-model.md).
 

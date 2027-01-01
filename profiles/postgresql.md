@@ -1,6 +1,6 @@
 # Perfil PostgreSQL (`PG`) — perfil relacional preferente
 
-**Estado:** perfil normativo **opt-in** vigente (0.2.0). Usar persistencia relacional lo convierte en candidato; obliga solo si el propietario lo adopta y la adopción queda registrada con fecha en el registro de estado. PostgreSQL es el perfil **preferente** para proyectos personales nuevos. MariaDB y MySQL son alternativas válidas y extensiones compatibles de este mismo perfil.
+**Estado:** perfil normativo **opt-in** vigente (0.2.1). Usar persistencia relacional lo convierte en candidato; obliga solo si el propietario lo adopta y la adopción queda registrada con fecha en el registro de estado. PostgreSQL es el perfil **preferente** para proyectos personales nuevos. MariaDB y MySQL son alternativas válidas y extensiones compatibles de este mismo perfil.
 **Materializado en:** MVP-09 (2026-12-26).
 **Procedencia:** ver [decisions/provenance.md](../decisions/provenance.md); decisiones DR-07, R-03 y G-4; CORE y modelo de madurez en [core/core-rules.md](../core/core-rules.md) y [core/maturity-model.md](../core/maturity-model.md).
 

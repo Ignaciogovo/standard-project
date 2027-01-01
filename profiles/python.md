@@ -1,6 +1,6 @@
 # Perfil Python (`PY`)
 
-**Estado:** perfil normativo **opt-in** vigente (0.2.0). Usar Python lo convierte en candidato; obliga solo si el propietario lo adopta y la adopción queda registrada con fecha en el registro de estado. No forma parte del CORE.
+**Estado:** perfil normativo **opt-in** vigente (0.2.1). Usar Python lo convierte en candidato; obliga solo si el propietario lo adopta y la adopción queda registrada con fecha en el registro de estado. No forma parte del CORE.
 **Materializado en:** MVP-09 (2026-12-26).
 **Procedencia:** ver [decisions/provenance.md](../decisions/provenance.md); decisiones B-7, DR-07 y DR-06; CORE y modelo de madurez en [core/core-rules.md](../core/core-rules.md) y [core/maturity-model.md](../core/maturity-model.md).
 
